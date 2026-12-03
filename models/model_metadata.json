@@ -1,0 +1,55 @@
+{
+  "best_model_name": "RandomForestClassifier",
+  "metrics": {
+    "DecisionTreeClassifier": {
+      "Accuracy": 0.8625,
+      "Macro Precision": 0.8595,
+      "Macro Recall": 0.859,
+      "Macro F1-Score": 0.8583
+    },
+    "RandomForestClassifier": {
+      "Accuracy": 0.9208,
+      "Macro Precision": 0.9179,
+      "Macro Recall": 0.9195,
+      "Macro F1-Score": 0.9181
+    }
+  },
+  "feature_columns": [
+    "urgency_keyword_count",
+    "affected_users",
+    "affected_users_band",
+    "critical_system",
+    "report_hour"
+  ],
+  "categorical_features": [
+    "affected_users_band"
+  ],
+  "numeric_features": [
+    "urgency_keyword_count",
+    "affected_users",
+    "critical_system",
+    "report_hour"
+  ],
+  "urgency_keywords": [
+    "down",
+    "urgent",
+    "critical",
+    "failure",
+    "outage",
+    "unable",
+    "blocked",
+    "error",
+    "not working",
+    "slow"
+  ],
+  "affected_users_bands": {
+    "Low": "1 to 5 users",
+    "Medium": "6 to 25 users",
+    "High": "More than 25 users"
+  },
+  "classes": [
+    "Normal",
+    "High",
+    "Urgent"
+  ]
+}

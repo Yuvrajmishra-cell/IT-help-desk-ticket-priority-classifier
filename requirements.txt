@@ -1,0 +1,19 @@
+# Core data handling and numerical computing
+pandas
+numpy
+
+# Machine Learning and model serialization
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+
+# Interactive web application
+streamlit
+
+# Jupyter Notebook support
+jupyter
+ipykernel
+nbformat

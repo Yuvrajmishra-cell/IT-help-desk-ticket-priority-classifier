@@ -1,0 +1,1201 @@
+ticket_id,ticket_text,affected_users,critical_system,report_hour,priority
+TKT-2179,Critical failure on Payroll Server; users are unable to log in and workflows are blocked.,42,1,10,Urgent
+TKT-1866,Critical failure on Payroll Server; users are unable to log in and workflows are blocked.,185,1,8,Urgent
+TKT-1102,Internal Wiki is running a bit slow today; please check when convenient.,1,0,17,Normal
+TKT-1440,Reporting slow performance and intermittent error messages on HR Leave Portal.,3,0,12,Normal
+TKT-1059,Department users are seeing frequent errors on Authentication Server (SSO) during peak hours.,22,1,9,High
+TKT-2121,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",227,1,10,Urgent
+TKT-1324,Several employees are experiencing repeated errors while accessing Employee Badge Reader; work is delayed.,11,0,17,High
+TKT-1975,Team Chat Plugin is not working properly; department workflow is partially blocked.,43,0,9,High
+TKT-1412,Urgent outage on Authentication Server (SSO). System is down with repeated server failure alerts.,43,1,3,Urgent
+TKT-1856,Employee Badge Reader is not working properly; department workflow is partially blocked.,29,0,18,High
+TKT-1821,Conference Room Projector is not working properly; department workflow is partially blocked.,31,0,22,High
+TKT-1045,Critical failure on Payroll Server; users are unable to log in and workflows are blocked.,84,1,3,Urgent
+TKT-1050,"Urgent! Unable to print slides from Training Portal, workflow blocked.",1,0,9,High
+TKT-1850,Internal Wiki is not working properly; department workflow is partially blocked.,5,0,10,Normal
+TKT-1241,VPN Concentrator is running a bit slow today; please check when convenient.,1,1,17,Normal
+TKT-1171,Users experiencing slow response and sync failure on Internal Wiki since morning.,7,0,14,High
+TKT-1524,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,4,0,7,Normal
+TKT-1766,Urgent outage on VPN Concentrator. System is down with repeated server failure alerts.,26,1,11,Urgent
+TKT-1839,Several employees are experiencing repeated errors while accessing Email Exchange Server; work is delayed.,9,1,9,High
+TKT-1424,Intermittent failure on Customer Portal causing delayed sync and error popups.,10,1,23,Urgent
+TKT-1381,Critical failure on Payroll Server; users are unable to log in and workflows are blocked.,63,1,2,Urgent
+TKT-1610,"URGENT: ERP System is completely down, causing a full outage for the team.",25,1,1,Urgent
+TKT-1677,Payment Gateway outage detected. Production operations are down and require urgent action.,83,1,13,Urgent
+TKT-1345,Single user unable to access Office Printer after password update.,3,0,10,Normal
+TKT-1110,Minor error on Team Chat Plugin when exporting a weekly summary report.,2,0,16,Normal
+TKT-1278,Payroll Server is not working on my workstation; requesting standard troubleshooting.,3,1,17,High
+TKT-1678,Minor error on Customer Portal when exporting a weekly summary report.,1,1,10,Normal
+TKT-1571,Department users are seeing frequent errors on Office Printer during peak hours.,40,0,14,High
+TKT-1359,Urgent outage on ERP System. System is down with repeated server failure alerts.,120,1,18,Urgent
+TKT-1599,Minor error on Internal Wiki when exporting a weekly summary report.,2,0,13,Normal
+TKT-1391,Urgent help needed: Customer Portal is not working for several team members.,44,1,10,Urgent
+TKT-1894,Employee Badge Reader is running a bit slow today; please check when convenient.,1,0,13,Normal
+TKT-1693,Need routine maintenance check for Test Environment; display settings keep resetting.,1,0,14,Normal
+TKT-1728,Payment Gateway is not working properly; department workflow is partially blocked.,25,1,9,Urgent
+TKT-1363,Users experiencing slow response and sync failure on Team Chat Plugin since morning.,10,0,13,High
+TKT-1597,Email Exchange Server outage detected. Production operations are down and require urgent action.,28,1,17,Urgent
+TKT-1428,Major slowdown on Training Portal; 40+ staff seeing error and slow loading.,41,0,16,High
+TKT-1071,Several employees are experiencing repeated errors while accessing Shared Network Drive; work is delayed.,43,0,17,High
+TKT-1322,Critical failure on Employee Badge Reader; users are unable to log in and workflows are blocked.,24,0,11,Urgent
+TKT-1653,HR Leave Portal is throwing an error and some users are unable to save their work.,23,0,16,High
+TKT-2066,Desktop Monitor is running a bit slow today; please check when convenient.,2,0,15,Normal
+TKT-1108,Conference Room Projector is throwing an error and some users are unable to save their work.,25,0,14,High
+TKT-2109,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,4,0,13,Normal
+TKT-1356,ERP System is throwing an error and some users are unable to save their work.,11,1,19,Urgent
+TKT-1951,ERP System outage detected. Production operations are down and require urgent action.,198,1,11,Urgent
+TKT-1343,Users experiencing slow response and sync failure on HR Leave Portal since morning.,28,0,11,High
+TKT-1355,Major Payment Gateway failure reported; all connections are down and staff are unable to proceed.,50,1,4,Urgent
+TKT-1024,Email Exchange Server is throwing an error and some users are unable to save their work.,6,1,2,Urgent
+TKT-1044,Users experiencing slow response and sync failure on Test Environment since morning.,16,0,18,High
+TKT-1244,Need routine maintenance check for Conference Room Projector; display settings keep resetting.,1,0,23,Normal
+TKT-1738,Major Authentication Server (SSO) failure reported; all connections are down and staff are unable to proceed.,37,1,16,Urgent
+TKT-2136,HR Leave Portal is not working on my workstation; requesting standard troubleshooting.,3,0,10,Normal
+TKT-1368,Need assistance: Employee Badge Reader has a recurring error and upload tasks are blocked.,30,0,11,High
+TKT-1164,Several employees are experiencing repeated errors while accessing Shared Network Drive; work is delayed.,11,0,9,High
+TKT-2116,Urgent outage on Customer Portal. System is down with repeated server failure alerts.,96,1,0,Urgent
+TKT-1333,Minor error on Office Printer when exporting a weekly summary report.,1,0,13,Normal
+TKT-1989,Reporting slow performance and intermittent error messages on Core Network Router.,31,1,16,High
+TKT-2173,Need assistance: Team Chat Plugin has a recurring error and upload tasks are blocked.,5,0,8,High
+TKT-2002,Requesting software installation and access setup for Conference Room Projector.,4,0,10,Normal
+TKT-1378,Urgent help needed: Shared Network Drive is not working for several team members.,16,0,4,High
+TKT-1310,Critical error on Email Exchange Server: service not working and multiple teams are blocked.,85,1,23,Urgent
+TKT-1156,Need assistance: Payment Gateway has a recurring error and upload tasks are blocked.,42,1,18,Urgent
+TKT-1211,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,4,0,12,Normal
+TKT-1087,Reporting slow performance and intermittent error messages on Training Portal.,3,0,7,Normal
+TKT-1169,Getting a permission error on Payment Gateway; unable to open my dashboard.,2,1,13,High
+TKT-1995,Requesting software installation and access setup for Internal Wiki.,4,0,16,Normal
+TKT-1052,Cloud API Gateway is not working on my workstation; requesting standard troubleshooting.,3,1,16,High
+TKT-1439,Critical failure on Authentication Server (SSO); users are unable to log in and workflows are blocked.,124,1,5,Urgent
+TKT-1550,Training Portal is running a bit slow today; please check when convenient.,1,0,3,Normal
+TKT-1491,Requesting software installation and access setup for Employee Badge Reader.,3,0,12,Normal
+TKT-1426,Reporting slow performance and intermittent error messages on Internal Wiki.,24,0,9,Normal
+TKT-1136,Test Environment is not working on my workstation; requesting standard troubleshooting.,1,0,13,Normal
+TKT-2192,Single user unable to access Office Printer after password update.,1,0,14,Normal
+TKT-1055,Users experiencing slow response and sync failure on Core Network Router since morning.,41,1,12,High
+TKT-1079,Critical failure on ERP System; users are unable to log in and workflows are blocked.,132,1,15,Urgent
+TKT-1431,Several employees are experiencing repeated errors while accessing Team Chat Plugin; work is delayed.,23,0,18,Normal
+TKT-1185,Minor error on Employee Badge Reader when exporting a weekly summary report.,1,0,10,Normal
+TKT-1057,Critical error on Customer Portal: service not working and multiple teams are blocked.,129,1,14,Urgent
+TKT-1943,Minor error on Shared Network Drive when exporting a weekly summary report.,1,0,13,Normal
+TKT-1851,HR Leave Portal is running a bit slow today; please check when convenient.,1,0,17,Normal
+TKT-2164,Single user unable to access Conference Room Projector after password update.,1,0,10,Normal
+TKT-1219,Need assistance: Internal Wiki has a recurring error and upload tasks are blocked.,30,0,14,High
+TKT-1845,Urgent help needed: Payroll Server is not working for several team members.,25,1,10,Urgent
+TKT-1114,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,135,1,23,Urgent
+TKT-1549,"URGENT: Payroll Server is completely down, causing a full outage for the team.",112,1,13,Urgent
+TKT-2019,Several employees are experiencing repeated errors while accessing Test Environment; work is delayed.,35,0,8,High
+TKT-2073,Urgent help needed: ERP System is not working for several team members.,36,1,9,Urgent
+TKT-1175,HR Leave Portal is not working on my workstation; requesting standard troubleshooting.,3,0,12,Normal
+TKT-2023,Urgent help needed: Desktop Monitor is not working for several team members.,18,0,11,High
+TKT-1616,Employee Badge Reader is running a bit slow today; please check when convenient.,2,0,12,Normal
+TKT-1514,Several employees are experiencing repeated errors while accessing Shared Network Drive; work is delayed.,7,0,15,Normal
+TKT-1462,Major Payment Gateway failure reported; all connections are down and staff are unable to proceed.,116,1,9,Urgent
+TKT-1287,Users experiencing slow response and sync failure on Desktop Monitor since morning.,5,0,10,Normal
+TKT-1382,URGENT critical issue: Internal Wiki is slow and not working on my desk!,1,0,9,High
+TKT-2008,How do I configure email notifications in Internal Wiki? Looking for guidance.,2,0,16,Normal
+TKT-1671,Users experiencing slow response and sync failure on Payroll Server since morning.,9,1,4,High
+TKT-1535,Major Payroll Server failure reported; all connections are down and staff are unable to proceed.,215,1,12,Urgent
+TKT-1910,"URGENT: Payment Gateway is completely down, causing a full outage for the team.",144,1,10,Urgent
+TKT-1293,Urgent help needed: Shared Network Drive is not working for several team members.,21,0,15,High
+TKT-1124,Reporting slow performance and intermittent error messages on ERP System.,42,1,17,Urgent
+TKT-1583,Shared Network Drive is running a bit slow today; please check when convenient.,1,0,14,Normal
+TKT-1141,Department users are seeing frequent errors on Shared Network Drive during peak hours.,28,0,15,Normal
+TKT-1736,Reporting slow performance and intermittent error messages on Training Portal.,24,0,12,High
+TKT-1082,Getting a permission error on ERP System; unable to open my dashboard.,2,1,13,High
+TKT-1882,Shared Network Drive is running a bit slow today; please check when convenient.,4,0,10,Normal
+TKT-1740,Single user unable to access Conference Room Projector after password update.,1,0,13,Normal
+TKT-2102,VPN Concentrator outage detected. Production operations are down and require urgent action.,180,1,14,Urgent
+TKT-1909,Critical error on Customer Portal: service not working and multiple teams are blocked.,26,1,17,Urgent
+TKT-2167,Users experiencing slow response and sync failure on Internal Wiki since morning.,35,0,16,High
+TKT-1937,How do I configure email notifications in HR Leave Portal? Looking for guidance.,1,0,9,Normal
+TKT-1372,Urgent outage on Customer Portal. System is down with repeated server failure alerts.,232,1,17,Urgent
+TKT-1890,Single user unable to access Team Chat Plugin after password update.,2,0,13,Normal
+TKT-1157,Customer Portal is throwing an error and some users are unable to save their work.,44,1,13,Urgent
+TKT-1992,Reporting slow performance and intermittent error messages on Team Chat Plugin.,4,0,10,Normal
+TKT-1622,Reporting slow performance and intermittent error messages on Test Environment.,15,0,18,High
+TKT-2038,Payroll Server is not working properly; department workflow is partially blocked.,12,1,10,Urgent
+TKT-1245,Major Email Exchange Server failure reported; all connections are down and staff are unable to proceed.,47,1,23,Urgent
+TKT-1159,Need routine maintenance check for Test Environment; display settings keep resetting.,4,0,11,Normal
+TKT-1746,Getting a permission error on Payment Gateway; unable to open my dashboard.,1,1,10,High
+TKT-1193,Department users are seeing frequent errors on HR Leave Portal during peak hours.,33,0,10,High
+TKT-1534,Minor error on Office Printer when exporting a weekly summary report.,1,0,14,Normal
+TKT-1904,How do I configure email notifications in Conference Room Projector? Looking for guidance.,1,0,15,Normal
+TKT-2004,Critical failure on Email Exchange Server; users are unable to log in and workflows are blocked.,216,1,11,Urgent
+TKT-2070,Several employees are experiencing repeated errors while accessing Email Exchange Server; work is delayed.,28,1,14,High
+TKT-1414,Major Production Database failure reported; all connections are down and staff are unable to proceed.,157,1,21,Urgent
+TKT-2187,Minor error on Office Printer when exporting a weekly summary report.,2,0,13,Normal
+TKT-1328,Need routine maintenance check for Office Printer; display settings keep resetting.,2,0,2,Normal
+TKT-1129,Need assistance: Desktop Monitor has a recurring error and upload tasks are blocked.,26,0,8,High
+TKT-1695,Major slowdown on Employee Badge Reader; 40+ staff seeing error and slow loading.,103,0,19,Urgent
+TKT-1631,Test Environment is not working properly; department workflow is partially blocked.,15,0,18,High
+TKT-1275,Reporting slow performance and intermittent error messages on Office Printer.,43,0,12,High
+TKT-2148,Major Email Exchange Server failure reported; all connections are down and staff are unable to proceed.,84,1,18,Urgent
+TKT-1309,Major slowdown on Internal Wiki; 40+ staff seeing error and slow loading.,105,0,15,High
+TKT-1234,Major slowdown on Training Portal; 40+ staff seeing error and slow loading.,115,0,19,Urgent
+TKT-2048,Major VPN Concentrator failure reported; all connections are down and staff are unable to proceed.,206,1,12,Urgent
+TKT-1623,Authentication Server (SSO) is throwing an error and some users are unable to save their work.,21,1,10,High
+TKT-1644,Reporting slow performance and intermittent error messages on Cloud API Gateway.,38,1,11,Urgent
+TKT-1479,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,1,0,11,Normal
+TKT-1472,Shared Network Drive is not working properly; department workflow is partially blocked.,5,0,12,Normal
+TKT-1926,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",235,1,3,Urgent
+TKT-2098,Users experiencing slow response and sync failure on Payroll Server since morning.,39,1,14,Urgent
+TKT-1627,Critical failure on Team Chat Plugin; users are unable to log in and workflows are blocked.,151,0,14,Urgent
+TKT-1395,Major slowdown on Shared Network Drive; 40+ staff seeing error and slow loading.,60,0,13,High
+TKT-1637,Desktop Monitor is not working on my workstation; requesting standard troubleshooting.,3,0,13,Normal
+TKT-1768,Department users are seeing frequent errors on Office Printer during peak hours.,33,0,13,Normal
+TKT-1533,Critical error on Authentication Server (SSO): service not working and multiple teams are blocked.,216,1,13,Urgent
+TKT-1718,Intermittent failure on VPN Concentrator causing delayed sync and error popups.,13,1,1,Urgent
+TKT-1667,Reporting slow performance and intermittent error messages on ERP System.,12,1,9,High
+TKT-1598,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,113,1,19,Urgent
+TKT-1482,Intermittent failure on Payroll Server causing delayed sync and error popups.,13,1,7,Urgent
+TKT-2103,Urgent help needed: Employee Badge Reader is not working for several team members.,36,0,14,High
+TKT-1315,"Urgent! Unable to print slides from Training Portal, workflow blocked.",1,0,12,Normal
+TKT-1729,Reporting slow performance and intermittent error messages on Production Database.,26,1,14,Urgent
+TKT-1210,VPN Concentrator is throwing an error and some users are unable to save their work.,18,1,2,Urgent
+TKT-1934,Minor error on Employee Badge Reader when exporting a weekly summary report.,1,0,14,Normal
+TKT-1434,Several employees are experiencing repeated errors while accessing Customer Portal; work is delayed.,4,1,17,High
+TKT-1329,"URGENT: Payroll Server is completely down, causing a full outage for the team.",95,1,12,Urgent
+TKT-1261,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,2,0,11,Normal
+TKT-2117,Requesting software installation and access setup for Shared Network Drive.,3,0,14,Normal
+TKT-1307,How do I configure email notifications in Test Environment? Looking for guidance.,1,0,13,Normal
+TKT-2067,Department users are seeing frequent errors on Shared Network Drive during peak hours.,29,0,10,High
+TKT-1928,Urgent outage on Email Exchange Server. System is down with repeated server failure alerts.,196,1,14,Urgent
+TKT-2025,Several employees are experiencing repeated errors while accessing Authentication Server (SSO); work is delayed.,11,1,11,High
+TKT-1271,Critical failure on Customer Portal; users are unable to log in and workflows are blocked.,126,1,14,Urgent
+TKT-1291,Reporting slow performance and intermittent error messages on Cloud API Gateway.,8,1,12,High
+TKT-1813,Cloud API Gateway is throwing an error and some users are unable to save their work.,39,1,8,High
+TKT-1097,Urgent outage on Core Network Router. System is down with repeated server failure alerts.,43,1,17,Urgent
+TKT-1888,Office Printer is not working on my workstation; requesting standard troubleshooting.,1,0,7,Normal
+TKT-1819,How do I configure email notifications in Conference Room Projector? Looking for guidance.,1,0,15,Normal
+TKT-1032,How do I configure email notifications in Conference Room Projector? Looking for guidance.,3,0,11,Normal
+TKT-1763,Requesting software installation and access setup for Internal Wiki.,1,0,13,Normal
+TKT-1954,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,237,1,18,Urgent
+TKT-1320,HR Leave Portal is throwing an error and some users are unable to save their work.,14,0,18,High
+TKT-1299,Several employees are experiencing repeated errors while accessing Test Environment; work is delayed.,23,0,18,Normal
+TKT-1200,VPN Concentrator is not working properly; department workflow is partially blocked.,6,1,10,Urgent
+TKT-1561,Several employees are experiencing repeated errors while accessing Internal Wiki; work is delayed.,13,0,16,High
+TKT-1179,Single user unable to access Team Chat Plugin after password update.,1,0,14,Normal
+TKT-2132,Urgent outage on Customer Portal. System is down with repeated server failure alerts.,96,1,14,Urgent
+TKT-1089,How do I configure email notifications in Desktop Monitor? Looking for guidance.,2,0,17,Normal
+TKT-1788,Need routine maintenance check for Employee Badge Reader; display settings keep resetting.,2,0,16,Normal
+TKT-1725,ERP System is throwing an error and some users are unable to save their work.,17,1,12,High
+TKT-1827,Shared Network Drive is not working on my workstation; requesting standard troubleshooting.,3,0,12,Normal
+TKT-1209,Intermittent failure on HR Leave Portal causing delayed sync and error popups.,14,0,13,High
+TKT-2040,HR Leave Portal is not working properly; department workflow is partially blocked.,38,0,9,High
+TKT-1297,"Authentication Server (SSO) feels slow for my account today, occasional timeout error.",1,1,8,High
+TKT-1998,Reporting slow performance and intermittent error messages on HR Leave Portal.,30,0,13,High
+TKT-1498,Need assistance: Office Printer has a recurring error and upload tasks are blocked.,9,0,15,High
+TKT-1835,Customer Portal is not working properly; department workflow is partially blocked.,38,1,12,Urgent
+TKT-1430,How do I configure email notifications in Internal Wiki? Looking for guidance.,4,0,16,Normal
+TKT-1507,Several employees are experiencing repeated errors while accessing Shared Network Drive; work is delayed.,15,0,9,High
+TKT-1831,Reporting slow performance and intermittent error messages on Employee Badge Reader.,14,0,11,High
+TKT-1694,Payment Gateway outage detected. Production operations are down and require urgent action.,151,1,22,Urgent
+TKT-1011,Training Portal is running a bit slow today; please check when convenient.,4,0,12,Normal
+TKT-1848,Single user unable to access Internal Wiki after password update.,2,0,12,Normal
+TKT-1463,Several employees are experiencing repeated errors while accessing Production Database; work is delayed.,28,1,8,High
+TKT-1199,Training Portal is not working properly; department workflow is partially blocked.,20,0,2,High
+TKT-1060,"URGENT: Payment Gateway is completely down, causing a full outage for the team.",119,1,14,Urgent
+TKT-1907,Minor error on Office Printer when exporting a weekly summary report.,4,0,11,Normal
+TKT-1997,Internal Wiki is running a bit slow today; please check when convenient.,3,0,11,Normal
+TKT-1276,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,70,1,4,Urgent
+TKT-1809,How do I configure email notifications in ERP System? Looking for guidance.,1,1,17,High
+TKT-1908,Need routine maintenance check for Test Environment; display settings keep resetting.,4,0,9,Normal
+TKT-1658,Minor error on Office Printer when exporting a weekly summary report.,4,0,9,Normal
+TKT-1957,Urgent help needed: Cloud API Gateway is not working for several team members.,26,1,9,Urgent
+TKT-1886,How do I configure email notifications in Internal Wiki? Looking for guidance.,1,0,10,Normal
+TKT-1221,Urgent help needed: Test Environment is not working for several team members.,34,0,17,High
+TKT-1789,Need assistance: Authentication Server (SSO) has a recurring error and upload tasks are blocked.,32,1,0,Urgent
+TKT-1712,Department users are seeing frequent errors on HR Leave Portal during peak hours.,8,0,11,Normal
+TKT-1714,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,1,0,12,Normal
+TKT-2113,Single user unable to access HR Leave Portal after password update.,3,0,16,Normal
+TKT-2191,Shared Network Drive is throwing an error and some users are unable to save their work.,37,0,13,High
+TKT-1790,Critical failure on Payment Gateway; users are unable to log in and workflows are blocked.,84,1,8,Urgent
+TKT-1416,Cloud API Gateway is not working on my workstation; requesting standard troubleshooting.,4,1,13,High
+TKT-1899,Major Desktop Monitor failure reported; all connections are down and staff are unable to proceed.,28,0,1,Urgent
+TKT-1935,Single user unable to access Office Printer after password update.,1,0,15,Normal
+TKT-1266,Critical failure on Core Network Router; users are unable to log in and workflows are blocked.,127,1,4,Urgent
+TKT-1632,Need routine maintenance check for Test Environment; display settings keep resetting.,4,0,10,Normal
+TKT-1248,Requesting software installation and access setup for Shared Network Drive.,1,0,11,Normal
+TKT-1683,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,89,1,8,Urgent
+TKT-1559,Urgent help needed: ERP System is not working for several team members.,33,1,9,Urgent
+TKT-2137,Several employees are experiencing repeated errors while accessing Internal Wiki; work is delayed.,10,0,12,High
+TKT-1968,Test Environment is not working properly; department workflow is partially blocked.,20,0,18,High
+TKT-2005,How do I configure email notifications in HR Leave Portal? Looking for guidance.,3,0,10,Normal
+TKT-1985,Requesting software installation and access setup for Payment Gateway.,4,1,11,Normal
+TKT-1295,Critical failure on Authentication Server (SSO); users are unable to log in and workflows are blocked.,152,1,4,Urgent
+TKT-1520,Critical error on Authentication Server (SSO): service not working and multiple teams are blocked.,99,1,18,Urgent
+TKT-1771,Several employees are experiencing repeated errors while accessing Training Portal; work is delayed.,42,0,11,Normal
+TKT-1084,Urgent help needed: Conference Room Projector is not working for several team members.,3,0,17,Normal
+TKT-1232,Requesting software installation and access setup for Test Environment.,1,0,17,Normal
+TKT-1621,Users experiencing slow response and sync failure on Cloud API Gateway since morning.,24,1,9,Urgent
+TKT-1334,Core Network Router is throwing an error and some users are unable to save their work.,12,1,13,High
+TKT-1130,Payment Gateway is not working on my workstation; requesting standard troubleshooting.,3,1,14,High
+TKT-2012,Urgent help needed: Training Portal is not working for several team members.,35,0,16,High
+TKT-1645,Internal Wiki is throwing an error and some users are unable to save their work.,13,0,3,High
+TKT-1974,Urgent help needed: VPN Concentrator is not working for several team members.,19,1,16,Urgent
+TKT-1383,Test Environment is not working on my workstation; requesting standard troubleshooting.,1,0,15,Normal
+TKT-1868,Critical failure on Cloud API Gateway; users are unable to log in and workflows are blocked.,204,1,3,Urgent
+TKT-1543,Intermittent failure on Email Exchange Server causing delayed sync and error popups.,21,1,12,Urgent
+TKT-2194,Single user unable to access Conference Room Projector after password update.,2,0,6,Normal
+TKT-1875,How do I configure email notifications in HR Leave Portal? Looking for guidance.,1,0,16,Normal
+TKT-1332,How do I configure email notifications in Office Printer? Looking for guidance.,1,0,9,Normal
+TKT-1410,Requesting software installation and access setup for Office Printer.,1,0,9,Normal
+TKT-1077,Requesting software installation and access setup for Team Chat Plugin.,1,0,13,Normal
+TKT-1869,Need routine maintenance check for Employee Badge Reader; display settings keep resetting.,4,0,4,Normal
+TKT-1139,HR Leave Portal is not working on my workstation; requesting standard troubleshooting.,4,0,11,Normal
+TKT-1544,Major ERP System failure reported; all connections are down and staff are unable to proceed.,176,1,11,Urgent
+TKT-1674,Several employees are experiencing repeated errors while accessing VPN Concentrator; work is delayed.,18,1,15,Urgent
+TKT-1921,Reporting slow performance and intermittent error messages on Employee Badge Reader.,33,0,17,High
+TKT-1064,Critical error on Payment Gateway: service not working and multiple teams are blocked.,44,1,1,Urgent
+TKT-1142,Several employees are experiencing repeated errors while accessing Shared Network Drive; work is delayed.,40,0,11,High
+TKT-1717,Need assistance: Customer Portal has a recurring error and upload tasks are blocked.,8,1,18,High
+TKT-1377,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,1,0,15,Normal
+TKT-1364,How do I configure email notifications in Training Portal? Looking for guidance.,1,0,10,Normal
+TKT-1140,Critical error on Production Database: service not working and multiple teams are blocked.,80,1,16,Urgent
+TKT-1885,Reporting slow performance and intermittent error messages on Test Environment.,9,0,8,High
+TKT-2042,Single user unable to access Training Portal after password update.,1,0,11,Normal
+TKT-1225,Payroll Server outage detected. Production operations are down and require urgent action.,95,1,16,Urgent
+TKT-1515,Users experiencing slow response and sync failure on ERP System since morning.,17,1,13,Urgent
+TKT-1267,"URGENT: Production Database is completely down, causing a full outage for the team.",115,1,4,Urgent
+TKT-2170,Major Payment Gateway failure reported; all connections are down and staff are unable to proceed.,130,1,4,Urgent
+TKT-1487,Payroll Server is throwing an error and some users are unable to save their work.,22,1,12,Urgent
+TKT-1353,Requesting software installation and access setup for Employee Badge Reader.,3,0,16,Normal
+TKT-2006,Requesting software installation and access setup for Employee Badge Reader.,4,0,14,Normal
+TKT-1618,Urgent help needed: Production Database is not working for several team members.,6,1,16,High
+TKT-1668,Requesting software installation and access setup for Desktop Monitor.,4,0,10,Normal
+TKT-1775,Department users are seeing frequent errors on HR Leave Portal during peak hours.,14,0,11,High
+TKT-1554,Reporting slow performance and intermittent error messages on Payment Gateway.,8,1,13,High
+TKT-1576,Need routine maintenance check for Test Environment; display settings keep resetting.,1,0,14,Normal
+TKT-1915,Single user unable to access HR Leave Portal after password update.,3,0,17,Normal
+TKT-1466,Office Printer is running a bit slow today; please check when convenient.,1,0,15,Normal
+TKT-1591,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,3,0,12,Normal
+TKT-1765,"URGENT: ERP System is completely down, causing a full outage for the team.",107,1,20,Urgent
+TKT-1635,"URGENT: Email Exchange Server is completely down, causing a full outage for the team.",78,1,16,Urgent
+TKT-1838,Urgent help needed: HR Leave Portal is not working for several team members.,3,0,10,Normal
+TKT-1290,Single user unable to access Internal Wiki after password update.,1,0,13,Normal
+TKT-1040,Need routine maintenance check for Training Portal; display settings keep resetting.,1,0,13,Normal
+TKT-1031,Core Network Router outage detected. Production operations are down and require urgent action.,175,1,11,Urgent
+TKT-1243,Need routine maintenance check for Employee Badge Reader; display settings keep resetting.,1,0,12,Normal
+TKT-1429,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,188,1,11,Urgent
+TKT-1137,Minor error on Desktop Monitor when exporting a weekly summary report.,1,0,12,Normal
+TKT-2101,"URGENT: HR Leave Portal is completely down, causing a full outage for the team.",61,0,14,Urgent
+TKT-1865,Need assistance: Cloud API Gateway has a recurring error and upload tasks are blocked.,38,1,11,Urgent
+TKT-1004,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,2,0,12,Normal
+TKT-1833,Single user unable to access Test Environment after password update.,1,0,14,Normal
+TKT-1603,How do I configure email notifications in Desktop Monitor? Looking for guidance.,1,0,11,Normal
+TKT-2034,Users experiencing slow response and sync failure on Payroll Server since morning.,44,1,10,Urgent
+TKT-1655,Minor error on HR Leave Portal when exporting a weekly summary report.,1,0,14,Normal
+TKT-1844,"VPN Concentrator feels slow for my account today, occasional timeout error.",2,1,16,High
+TKT-1784,"URGENT: Authentication Server (SSO) is completely down, causing a full outage for the team.",85,1,23,Urgent
+TKT-2074,How do I configure email notifications in Internal Wiki? Looking for guidance.,1,0,17,Normal
+TKT-1443,Training Portal is not working on my workstation; requesting standard troubleshooting.,4,0,11,Normal
+TKT-2178,"URGENT: HR Leave Portal is completely down, causing a full outage for the team.",201,0,4,Urgent
+TKT-1436,Reporting slow performance and intermittent error messages on Customer Portal.,14,1,9,Urgent
+TKT-2169,Shared Network Drive is not working properly; department workflow is partially blocked.,37,0,15,High
+TKT-1101,URGENT critical issue: Internal Wiki is slow and not working on my desk!,1,0,11,High
+TKT-1773,URGENT critical issue: Test Environment is slow and not working on my desk!,1,0,16,High
+TKT-1495,Authentication Server (SSO) outage detected. Production operations are down and require urgent action.,193,1,15,Urgent
+TKT-2028,Minor error on Shared Network Drive when exporting a weekly summary report.,3,0,10,Normal
+TKT-1807,Department users are seeing frequent errors on Desktop Monitor during peak hours.,9,0,10,Normal
+TKT-2142,Requesting software installation and access setup for Core Network Router.,2,1,11,Normal
+TKT-1846,Single user unable to access Office Printer after password update.,1,0,12,Normal
+TKT-1987,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,2,0,11,Normal
+TKT-1228,Customer Portal outage detected. Production operations are down and require urgent action.,84,1,16,Urgent
+TKT-2193,Getting a permission error on Customer Portal; unable to open my dashboard.,2,1,15,High
+TKT-1672,Major slowdown on Office Printer; 40+ staff seeing error and slow loading.,93,0,17,High
+TKT-1859,Urgent outage on Authentication Server (SSO). System is down with repeated server failure alerts.,173,1,3,Urgent
+TKT-1925,Several employees are experiencing repeated errors while accessing Office Printer; work is delayed.,43,0,8,High
+TKT-1067,Shared Network Drive is throwing an error and some users are unable to save their work.,43,0,17,High
+TKT-1068,Need routine maintenance check for Conference Room Projector; display settings keep resetting.,1,0,10,Normal
+TKT-1817,Payroll Server is not working properly; department workflow is partially blocked.,12,1,15,Urgent
+TKT-1212,Test Environment is down across the floor; many employees are blocked and unable to work.,42,0,17,High
+TKT-1013,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,1,0,16,Normal
+TKT-1494,Requesting software installation and access setup for Shared Network Drive.,2,0,16,Normal
+TKT-2165,Users experiencing slow response and sync failure on Desktop Monitor since morning.,31,0,11,High
+TKT-1300,Department users are seeing frequent errors on Employee Badge Reader during peak hours.,19,0,1,High
+TKT-1411,Need routine maintenance check for Shared Network Drive; display settings keep resetting.,3,0,9,Normal
+TKT-1757,Single user unable to access Shared Network Drive after password update.,1,0,15,Normal
+TKT-2075,HR Leave Portal is not working on my workstation; requesting standard troubleshooting.,1,0,12,Normal
+TKT-1696,"Email Exchange Server feels slow for my account today, occasional timeout error.",2,1,13,High
+TKT-2151,Single user unable to access Team Chat Plugin after password update.,3,0,4,Normal
+TKT-1724,Urgent help needed: Shared Network Drive is not working for several team members.,23,0,11,High
+TKT-2016,Users experiencing slow response and sync failure on Payment Gateway since morning.,6,1,8,Urgent
+TKT-1528,How do I configure email notifications in Internal Wiki? Looking for guidance.,1,0,17,Normal
+TKT-1600,Payroll Server outage detected. Production operations are down and require urgent action.,26,1,1,Urgent
+TKT-2120,Users experiencing slow response and sync failure on Cloud API Gateway since morning.,29,1,8,Urgent
+TKT-1567,Major Cloud API Gateway failure reported; all connections are down and staff are unable to proceed.,205,1,5,Urgent
+TKT-1731,Several employees are experiencing repeated errors while accessing VPN Concentrator; work is delayed.,27,1,15,High
+TKT-1274,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,4,0,4,Normal
+TKT-1967,Need routine maintenance check for Training Portal; display settings keep resetting.,4,0,13,Normal
+TKT-1238,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,2,0,10,Normal
+TKT-1406,"Urgent! Unable to print slides from Employee Badge Reader, workflow blocked.",1,0,16,High
+TKT-1003,Critical failure on Core Network Router; users are unable to log in and workflows are blocked.,135,1,8,Urgent
+TKT-1007,Several employees are experiencing repeated errors while accessing Customer Portal; work is delayed.,25,1,9,Urgent
+TKT-1312,VPN Concentrator outage detected. Production operations are down and require urgent action.,54,1,4,Urgent
+TKT-2091,ERP System is throwing an error and some users are unable to save their work.,13,1,13,Urgent
+TKT-1452,Urgent outage on Core Network Router. System is down with repeated server failure alerts.,150,1,4,Urgent
+TKT-1722,Production Database is not working properly; department workflow is partially blocked.,43,1,12,Urgent
+TKT-1216,Critical failure on Desktop Monitor; users are unable to log in and workflows are blocked.,84,0,6,Urgent
+TKT-2086,Users experiencing slow response and sync failure on Cloud API Gateway since morning.,9,1,18,Urgent
+TKT-1028,Urgent help needed: Email Exchange Server is not working for several team members.,30,1,9,Urgent
+TKT-2158,Need routine maintenance check for Training Portal; display settings keep resetting.,3,0,15,Normal
+TKT-1362,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,1,0,18,Normal
+TKT-1823,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,47,1,15,Urgent
+TKT-1781,Major slowdown on Shared Network Drive; 40+ staff seeing error and slow loading.,99,0,8,High
+TKT-1629,Urgent outage on ERP System. System is down with repeated server failure alerts.,149,1,10,Urgent
+TKT-1454,Reporting slow performance and intermittent error messages on HR Leave Portal.,22,0,13,High
+TKT-1739,Urgent outage on Production Database. System is down with repeated server failure alerts.,121,1,12,Urgent
+TKT-1536,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,1,0,14,Normal
+TKT-2050,Users experiencing slow response and sync failure on Team Chat Plugin since morning.,41,0,14,High
+TKT-1399,URGENT critical issue: Team Chat Plugin is slow and not working on my desk!,2,0,10,High
+TKT-1257,Urgent help needed: Test Environment is not working for several team members.,38,0,9,High
+TKT-1292,Minor error on Shared Network Drive when exporting a weekly summary report.,3,0,11,Normal
+TKT-1026,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,15,Normal
+TKT-1337,Reporting slow performance and intermittent error messages on Desktop Monitor.,3,0,20,Normal
+TKT-1585,Office Printer is throwing an error and some users are unable to save their work.,12,0,23,High
+TKT-1048,Critical error on ERP System: service not working and multiple teams are blocked.,151,1,22,Urgent
+TKT-1319,Critical error on Authentication Server (SSO): service not working and multiple teams are blocked.,156,1,11,Urgent
+TKT-1107,Minor error on Office Printer when exporting a weekly summary report.,2,0,14,Normal
+TKT-1799,Customer Portal outage detected. Production operations are down and require urgent action.,105,1,22,Urgent
+TKT-1056,Several employees are experiencing repeated errors while accessing Customer Portal; work is delayed.,14,1,10,Urgent
+TKT-1523,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,1,0,17,Normal
+TKT-1214,Reporting slow performance and intermittent error messages on HR Leave Portal.,30,0,14,High
+TKT-1121,Cloud API Gateway is throwing an error and some users are unable to save their work.,11,1,13,High
+TKT-1918,Requesting software installation and access setup for Internal Wiki.,1,0,16,Normal
+TKT-2068,Core Network Router is not working properly; department workflow is partially blocked.,31,1,15,Urgent
+TKT-2118,Requesting software installation and access setup for Employee Badge Reader.,1,0,17,Normal
+TKT-1073,Need routine maintenance check for Office Printer; display settings keep resetting.,4,0,10,Normal
+TKT-1948,Shared Network Drive is running a bit slow today; please check when convenient.,2,0,10,Normal
+TKT-1747,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,1,0,11,Normal
+TKT-1716,URGENT critical issue: Shared Network Drive is slow and not working on my desk!,1,0,15,High
+TKT-1558,Single user unable to access Office Printer after password update.,1,0,15,Normal
+TKT-2082,Single user unable to access Training Portal after password update.,1,0,14,Normal
+TKT-2046,Customer Portal outage detected. Production operations are down and require urgent action.,37,1,19,Urgent
+TKT-1553,Several employees are experiencing repeated errors while accessing Payment Gateway; work is delayed.,36,1,13,Urgent
+TKT-1562,Need routine maintenance check for Training Portal; display settings keep resetting.,3,0,10,Normal
+TKT-1425,"URGENT: Email Exchange Server is completely down, causing a full outage for the team.",33,1,14,Urgent
+TKT-2014,Team Chat Plugin is not working properly; department workflow is partially blocked.,40,0,18,High
+TKT-1326,Single user unable to access Test Environment after password update.,1,0,15,Normal
+TKT-1924,Major Payroll Server failure reported; all connections are down and staff are unable to proceed.,137,1,9,Urgent
+TKT-1317,VPN Concentrator is throwing an error and some users are unable to save their work.,28,1,11,Urgent
+TKT-1804,Training Portal is throwing an error and some users are unable to save their work.,33,0,17,High
+TKT-2163,Urgent outage on Email Exchange Server. System is down with repeated server failure alerts.,190,1,3,Urgent
+TKT-1529,Test Environment is running a bit slow today; please check when convenient.,1,0,15,Normal
+TKT-1837,Urgent outage on Customer Portal. System is down with repeated server failure alerts.,21,1,8,Urgent
+TKT-1715,Urgent help needed: Team Chat Plugin is not working for several team members.,33,0,14,High
+TKT-1901,Users experiencing slow response and sync failure on Office Printer since morning.,4,0,10,Normal
+TKT-1061,Payment Gateway is not working properly; department workflow is partially blocked.,44,1,12,Urgent
+TKT-1723,Need routine maintenance check for Shared Network Drive; display settings keep resetting.,4,0,12,Normal
+TKT-1093,Single user unable to access HR Leave Portal after password update.,1,0,16,Normal
+TKT-1858,Authentication Server (SSO) is not working properly; department workflow is partially blocked.,8,1,15,High
+TKT-1619,Need assistance: Training Portal has a recurring error and upload tasks are blocked.,20,0,11,High
+TKT-1352,Customer Portal is throwing an error and some users are unable to save their work.,10,1,10,High
+TKT-1933,Need routine maintenance check for Customer Portal; display settings keep resetting.,3,1,16,Normal
+TKT-1281,How do I configure email notifications in HR Leave Portal? Looking for guidance.,4,0,10,Normal
+TKT-1421,Reporting slow performance and intermittent error messages on Cloud API Gateway.,8,1,19,Urgent
+TKT-2115,Several employees are experiencing repeated errors while accessing HR Leave Portal; work is delayed.,26,0,12,Normal
+TKT-1360,Intermittent failure on Cloud API Gateway causing delayed sync and error popups.,11,1,20,Urgent
+TKT-1423,"Urgent! Unable to print slides from HR Leave Portal, workflow blocked.",1,0,9,High
+TKT-1679,Critical failure on Payment Gateway; users are unable to log in and workflows are blocked.,136,1,18,Urgent
+TKT-1527,Getting a permission error on VPN Concentrator; unable to open my dashboard.,2,1,8,High
+TKT-1478,Payment Gateway is not working properly; department workflow is partially blocked.,5,1,15,High
+TKT-2095,Single user unable to access Team Chat Plugin after password update.,3,0,17,Normal
+TKT-1183,Email Exchange Server outage detected. Production operations are down and require urgent action.,171,1,9,Urgent
+TKT-2092,Test Environment is throwing an error and some users are unable to save their work.,28,0,18,High
+TKT-1433,How do I configure email notifications in Shared Network Drive? Looking for guidance.,1,0,9,Normal
+TKT-1111,Urgent outage on Email Exchange Server. System is down with repeated server failure alerts.,209,1,1,Urgent
+TKT-1371,Requesting software installation and access setup for Desktop Monitor.,1,0,14,Normal
+TKT-1240,Urgent help needed: Internal Wiki is not working for several team members.,15,0,10,High
+TKT-1709,Urgent help needed: Email Exchange Server is not working for several team members.,5,1,10,High
+TKT-1630,"Payroll Server feels slow for my account today, occasional timeout error.",1,1,9,High
+TKT-1594,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",79,1,16,Urgent
+TKT-1486,Critical error on Payment Gateway: service not working and multiple teams are blocked.,236,1,8,Urgent
+TKT-1701,Need routine maintenance check for Conference Room Projector; display settings keep resetting.,1,0,14,Normal
+TKT-1262,Single user unable to access Conference Room Projector after password update.,1,0,12,Normal
+TKT-1480,Users experiencing slow response and sync failure on Cloud API Gateway since morning.,32,1,2,Urgent
+TKT-1650,Need assistance: Team Chat Plugin has a recurring error and upload tasks are blocked.,8,0,5,High
+TKT-1340,How do I configure email notifications in Shared Network Drive? Looking for guidance.,2,0,16,Normal
+TKT-1669,"Urgent! Unable to print slides from Training Portal, workflow blocked.",1,0,16,Normal
+TKT-1552,Critical failure on Shared Network Drive; users are unable to log in and workflows are blocked.,230,0,14,Urgent
+TKT-1459,Users experiencing slow response and sync failure on Test Environment since morning.,35,0,9,High
+TKT-1184,Critical failure on Training Portal; users are unable to log in and workflows are blocked.,81,0,4,Urgent
+TKT-1138,Test Environment is running a bit slow today; please check when convenient.,2,0,15,Normal
+TKT-2161,Intermittent failure on HR Leave Portal causing delayed sync and error popups.,7,0,10,High
+TKT-1707,VPN Concentrator is throwing an error and some users are unable to save their work.,14,1,16,High
+TKT-1582,Users experiencing slow response and sync failure on Training Portal since morning.,32,0,16,High
+TKT-1081,Payroll Server is throwing an error and some users are unable to save their work.,25,1,11,Urgent
+TKT-1769,Urgent help needed: Conference Room Projector is not working for several team members.,20,0,11,High
+TKT-1870,Training Portal is not working on my workstation; requesting standard troubleshooting.,2,0,11,Normal
+TKT-1762,Need routine maintenance check for Payroll Server; display settings keep resetting.,1,1,23,High
+TKT-1030,Conference Room Projector is running a bit slow today; please check when convenient.,1,0,17,Normal
+TKT-1542,URGENT critical issue: Desktop Monitor is slow and not working on my desk!,1,0,12,High
+TKT-1166,Cloud API Gateway outage detected. Production operations are down and require urgent action.,183,1,14,Urgent
+TKT-1249,Minor error on HR Leave Portal when exporting a weekly summary report.,1,0,10,Normal
+TKT-1308,Need assistance: VPN Concentrator has a recurring error and upload tasks are blocked.,33,1,8,Urgent
+TKT-1448,Users experiencing slow response and sync failure on Core Network Router since morning.,26,1,10,Urgent
+TKT-1347,Need routine maintenance check for Test Environment; display settings keep resetting.,4,0,6,Normal
+TKT-1335,Minor error on Training Portal when exporting a weekly summary report.,1,0,11,Normal
+TKT-1286,Department users are seeing frequent errors on Authentication Server (SSO) during peak hours.,26,1,16,High
+TKT-1950,"URGENT: ERP System is completely down, causing a full outage for the team.",177,1,19,Urgent
+TKT-1098,Shared Network Drive is not working on my workstation; requesting standard troubleshooting.,1,0,14,Normal
+TKT-1468,Training Portal is running a bit slow today; please check when convenient.,1,0,14,Normal
+TKT-2037,Team Chat Plugin is running a bit slow today; please check when convenient.,1,0,15,Normal
+TKT-1913,Requesting software installation and access setup for Team Chat Plugin.,1,0,9,Normal
+TKT-1756,Users experiencing slow response and sync failure on HR Leave Portal since morning.,6,0,17,High
+TKT-1945,Single user unable to access Office Printer after password update.,1,0,15,Normal
+TKT-1614,Users experiencing slow response and sync failure on ERP System since morning.,37,1,16,Urgent
+TKT-1802,Department users are seeing frequent errors on Desktop Monitor during peak hours.,6,0,10,High
+TKT-1758,Conference Room Projector is running a bit slow today; please check when convenient.,1,0,10,Normal
+TKT-1689,Internal Wiki is not working on my workstation; requesting standard troubleshooting.,1,0,16,Normal
+TKT-1066,Requesting software installation and access setup for Desktop Monitor.,2,0,14,Normal
+TKT-1794,How do I configure email notifications in HR Leave Portal? Looking for guidance.,1,0,11,Normal
+TKT-1744,Single user unable to access Test Environment after password update.,1,0,10,Normal
+TKT-1568,Need assistance: HR Leave Portal has a recurring error and upload tasks are blocked.,41,0,17,High
+TKT-2084,Department users are seeing frequent errors on Shared Network Drive during peak hours.,12,0,4,Normal
+TKT-2099,Urgent outage on Customer Portal. System is down with repeated server failure alerts.,152,1,12,Urgent
+TKT-1303,Major Test Environment failure reported; all connections are down and staff are unable to proceed.,86,0,7,Urgent
+TKT-1255,Production Database outage detected. Production operations are down and require urgent action.,169,1,18,Urgent
+TKT-1959,Need routine maintenance check for Conference Room Projector; display settings keep resetting.,1,0,11,Normal
+TKT-2024,HR Leave Portal is not working properly; department workflow is partially blocked.,19,0,17,High
+TKT-1313,"VPN Concentrator feels slow for my account today, occasional timeout error.",1,1,15,High
+TKT-1530,Need routine maintenance check for Employee Badge Reader; display settings keep resetting.,4,0,16,Normal
+TKT-1222,How do I configure email notifications in Shared Network Drive? Looking for guidance.,1,0,17,Normal
+TKT-1389,Need routine maintenance check for Test Environment; display settings keep resetting.,1,0,14,Normal
+TKT-1236,Need routine maintenance check for Office Printer; display settings keep resetting.,2,0,13,Normal
+TKT-1810,"URGENT: Shared Network Drive is completely down, causing a full outage for the team.",70,0,6,Urgent
+TKT-1483,Department users are seeing frequent errors on Office Printer during peak hours.,15,0,4,High
+TKT-1713,"URGENT: Core Network Router is completely down, causing a full outage for the team.",43,1,2,Urgent
+TKT-1306,Single user unable to access Employee Badge Reader after password update.,1,0,13,Normal
+TKT-2111,Desktop Monitor is not working properly; department workflow is partially blocked.,23,0,18,High
+TKT-2090,Several employees are experiencing repeated errors while accessing ERP System; work is delayed.,11,1,18,Urgent
+TKT-1772,Users experiencing slow response and sync failure on Test Environment since morning.,28,0,12,High
+TKT-1917,Single user unable to access Training Portal after password update.,4,0,16,Normal
+TKT-2139,Department users are seeing frequent errors on Training Portal during peak hours.,19,0,15,Normal
+TKT-1250,Urgent outage on VPN Concentrator. System is down with repeated server failure alerts.,40,1,10,Urgent
+TKT-1760,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,243,1,17,Urgent
+TKT-1595,Customer Portal outage detected. Production operations are down and require urgent action.,143,1,4,Urgent
+TKT-1072,Department users are seeing frequent errors on HR Leave Portal during peak hours.,6,0,11,Normal
+TKT-1095,Minor error on Test Environment when exporting a weekly summary report.,1,0,10,Normal
+TKT-1546,URGENT critical issue: Employee Badge Reader is slow and not working on my desk!,1,0,17,High
+TKT-1034,Single user unable to access Test Environment after password update.,2,0,15,Normal
+TKT-1862,VPN Concentrator outage detected. Production operations are down and require urgent action.,243,1,15,Urgent
+TKT-1579,Department users are seeing frequent errors on VPN Concentrator during peak hours.,26,1,10,High
+TKT-1449,Intermittent failure on Training Portal causing delayed sync and error popups.,27,0,12,High
+TKT-1446,Urgent outage on Email Exchange Server. System is down with repeated server failure alerts.,43,1,20,Urgent
+TKT-1260,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,1,0,15,Normal
+TKT-1205,Single user unable to access Conference Room Projector after password update.,2,0,13,Normal
+TKT-1573,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,3,0,13,Normal
+TKT-1824,Requesting software installation and access setup for Team Chat Plugin.,1,0,11,Normal
+TKT-1586,Need routine maintenance check for Training Portal; display settings keep resetting.,4,0,12,Normal
+TKT-1366,Several employees are experiencing repeated errors while accessing Desktop Monitor; work is delayed.,15,0,15,Normal
+TKT-1812,Several employees are experiencing repeated errors while accessing Customer Portal; work is delayed.,7,1,15,High
+TKT-1078,Minor error on Internal Wiki when exporting a weekly summary report.,1,0,14,Normal
+TKT-1085,Minor error on Shared Network Drive when exporting a weekly summary report.,1,0,10,Normal
+TKT-1539,Critical error on Payroll Server: service not working and multiple teams are blocked.,57,1,8,Urgent
+TKT-1083,Desktop Monitor is running a bit slow today; please check when convenient.,4,0,17,Normal
+TKT-1458,Major slowdown on Shared Network Drive; 40+ staff seeing error and slow loading.,73,0,12,High
+TKT-2138,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,4,0,11,Normal
+TKT-1615,Several employees are experiencing repeated errors while accessing Training Portal; work is delayed.,11,0,17,High
+TKT-2186,Need routine maintenance check for Team Chat Plugin; display settings keep resetting.,1,0,10,Normal
+TKT-2076,Critical error on Payroll Server: service not working and multiple teams are blocked.,250,1,8,Urgent
+TKT-1737,Minor error on Production Database when exporting a weekly summary report.,2,1,9,High
+TKT-1437,Need assistance: Core Network Router has a recurring error and upload tasks are blocked.,11,1,12,Urgent
+TKT-1555,Critical failure on Cloud API Gateway; users are unable to log in and workflows are blocked.,236,1,7,Urgent
+TKT-2080,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,1,0,11,Normal
+TKT-2062,Test Environment is not working properly; department workflow is partially blocked.,18,0,11,High
+TKT-1351,Reporting slow performance and intermittent error messages on Training Portal.,35,0,8,High
+TKT-1197,Requesting software installation and access setup for HR Leave Portal.,3,0,21,Normal
+TKT-1465,Users experiencing slow response and sync failure on Customer Portal since morning.,4,1,16,High
+TKT-1589,Need assistance: ERP System has a recurring error and upload tasks are blocked.,37,1,3,Urgent
+TKT-1006,Reporting slow performance and intermittent error messages on Team Chat Plugin.,21,0,17,High
+TKT-1311,Desktop Monitor is throwing an error and some users are unable to save their work.,39,0,18,High
+TKT-1662,Authentication Server (SSO) outage detected. Production operations are down and require urgent action.,136,1,6,Urgent
+TKT-1405,Single user unable to access Internal Wiki after password update.,4,0,10,Normal
+TKT-2196,Major Payroll Server failure reported; all connections are down and staff are unable to proceed.,85,1,21,Urgent
+TKT-2044,Reporting slow performance and intermittent error messages on Production Database.,32,1,12,High
+TKT-2058,Single user unable to access Internal Wiki after password update.,1,0,15,Normal
+TKT-1105,Need assistance: Customer Portal has a recurring error and upload tasks are blocked.,42,1,14,Urgent
+TKT-1537,How do I configure email notifications in Conference Room Projector? Looking for guidance.,4,0,14,Normal
+TKT-1606,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,17,Normal
+TKT-1063,Requesting software installation and access setup for Test Environment.,1,0,9,Normal
+TKT-1282,Urgent help needed: Desktop Monitor is not working for several team members.,43,0,18,High
+TKT-2056,Several employees are experiencing repeated errors while accessing Desktop Monitor; work is delayed.,32,0,16,High
+TKT-1239,Need routine maintenance check for Team Chat Plugin; display settings keep resetting.,1,0,10,Normal
+TKT-1224,Several employees are experiencing repeated errors while accessing Employee Badge Reader; work is delayed.,19,0,11,High
+TKT-1146,Requesting software installation and access setup for Office Printer.,1,0,17,Normal
+TKT-2119,Requesting software installation and access setup for Team Chat Plugin.,4,0,11,Normal
+TKT-1374,Department users are seeing frequent errors on Office Printer during peak hours.,39,0,8,High
+TKT-1119,VPN Concentrator outage detected. Production operations are down and require urgent action.,29,1,10,Urgent
+TKT-1803,Email Exchange Server outage detected. Production operations are down and require urgent action.,172,1,7,Urgent
+TKT-1251,Urgent outage on VPN Concentrator. System is down with repeated server failure alerts.,192,1,19,Urgent
+TKT-2157,Shared Network Drive is running a bit slow today; please check when convenient.,1,0,11,Normal
+TKT-1010,Requesting software installation and access setup for Internal Wiki.,1,0,16,Normal
+TKT-1450,Several employees are experiencing repeated errors while accessing Core Network Router; work is delayed.,20,1,17,High
+TKT-1874,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,3,0,10,Normal
+TKT-1390,Single user unable to access Internal Wiki after password update.,2,0,15,Normal
+TKT-1966,Email Exchange Server is not working on my workstation; requesting standard troubleshooting.,4,1,5,High
+TKT-1461,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,97,1,6,Urgent
+TKT-2147,Urgent help needed: ERP System is not working for several team members.,27,1,16,Urgent
+TKT-1145,Critical failure on Email Exchange Server; users are unable to log in and workflows are blocked.,63,1,23,Urgent
+TKT-1502,Minor error on Payment Gateway when exporting a weekly summary report.,3,1,9,High
+TKT-2108,Minor error on Office Printer when exporting a weekly summary report.,3,0,11,Normal
+TKT-1540,Production Database is not working properly; department workflow is partially blocked.,42,1,9,Urgent
+TKT-1178,"URGENT: Payroll Server is completely down, causing a full outage for the team.",50,1,7,Urgent
+TKT-2159,Several employees are experiencing repeated errors while accessing Team Chat Plugin; work is delayed.,30,0,8,High
+TKT-2051,Shared Network Drive is not working on my workstation; requesting standard troubleshooting.,3,0,13,Normal
+TKT-1584,Users experiencing slow response and sync failure on Test Environment since morning.,10,0,10,High
+TKT-2195,Shared Network Drive is not working on my workstation; requesting standard troubleshooting.,4,0,11,Normal
+TKT-1008,URGENT critical issue: Office Printer is slow and not working on my desk!,1,0,11,High
+TKT-1574,Major ERP System failure reported; all connections are down and staff are unable to proceed.,107,1,4,Urgent
+TKT-1843,Reporting slow performance and intermittent error messages on Authentication Server (SSO).,38,1,15,Urgent
+TKT-1358,Several employees are experiencing repeated errors while accessing Payment Gateway; work is delayed.,19,1,17,High
+TKT-1330,Minor error on Employee Badge Reader when exporting a weekly summary report.,4,0,10,Normal
+TKT-1705,Critical error on Payment Gateway: service not working and multiple teams are blocked.,88,1,8,Urgent
+TKT-1830,Reporting slow performance and intermittent error messages on Employee Badge Reader.,29,0,14,High
+TKT-1259,Need assistance: Desktop Monitor has a recurring error and upload tasks are blocked.,42,0,11,High
+TKT-1891,Internal Wiki is not working on my workstation; requesting standard troubleshooting.,4,0,11,Normal
+TKT-1834,Need routine maintenance check for Shared Network Drive; display settings keep resetting.,2,0,11,Normal
+TKT-2188,Critical failure on Test Environment; users are unable to log in and workflows are blocked.,163,0,4,Urgent
+TKT-1905,Need assistance: Shared Network Drive has a recurring error and upload tasks are blocked.,43,0,16,High
+TKT-1526,Need assistance: Core Network Router has a recurring error and upload tasks are blocked.,19,1,10,Urgent
+TKT-1814,How do I configure email notifications in Desktop Monitor? Looking for guidance.,1,0,12,Normal
+TKT-1732,Urgent help needed: Desktop Monitor is not working for several team members.,25,0,0,High
+TKT-2032,Intermittent failure on Payment Gateway causing delayed sync and error popups.,9,1,7,High
+TKT-2141,Requesting software installation and access setup for HR Leave Portal.,3,0,15,Normal
+TKT-1441,"URGENT: Authentication Server (SSO) is completely down, causing a full outage for the team.",194,1,8,Urgent
+TKT-1532,Critical error on VPN Concentrator: service not working and multiple teams are blocked.,98,1,11,Urgent
+TKT-1960,"URGENT: VPN Concentrator is completely down, causing a full outage for the team.",55,1,21,Urgent
+TKT-1229,"URGENT: Production Database is completely down, causing a full outage for the team.",146,1,16,Urgent
+TKT-2041,"Customer Portal feels slow for my account today, occasional timeout error.",1,1,15,High
+TKT-1213,Users experiencing slow response and sync failure on Core Network Router since morning.,37,1,18,Urgent
+TKT-1080,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,3,0,8,Normal
+TKT-1149,Department users are seeing frequent errors on Production Database during peak hours.,17,1,17,High
+TKT-1592,Need routine maintenance check for Conference Room Projector; display settings keep resetting.,1,0,9,Normal
+TKT-1708,Requesting software installation and access setup for Shared Network Drive.,1,0,9,Normal
+TKT-1590,Users experiencing slow response and sync failure on Internal Wiki since morning.,19,0,8,High
+TKT-1134,Office Printer is running a bit slow today; please check when convenient.,1,0,10,Normal
+TKT-1782,Need assistance: ERP System has a recurring error and upload tasks are blocked.,13,1,10,High
+TKT-1409,"URGENT: Email Exchange Server is completely down, causing a full outage for the team.",247,1,10,Urgent
+TKT-1970,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",196,1,12,Urgent
+TKT-1508,Desktop Monitor is not working on my workstation; requesting standard troubleshooting.,2,0,14,Normal
+TKT-1877,Users experiencing slow response and sync failure on Authentication Server (SSO) since morning.,17,1,12,Urgent
+TKT-1505,Users experiencing slow response and sync failure on Cloud API Gateway since morning.,15,1,6,Urgent
+TKT-1719,Major Payroll Server failure reported; all connections are down and staff are unable to proceed.,94,1,1,Urgent
+TKT-1348,Reporting slow performance and intermittent error messages on Internal Wiki.,32,0,10,High
+TKT-1387,"URGENT: Production Database is completely down, causing a full outage for the team.",67,1,7,Urgent
+TKT-1001,Conference Room Projector is running a bit slow today; please check when convenient.,1,0,16,Normal
+TKT-1361,Critical error on Authentication Server (SSO): service not working and multiple teams are blocked.,145,1,7,Urgent
+TKT-2134,URGENT critical issue: Desktop Monitor is slow and not working on my desk!,1,0,13,High
+TKT-1476,Single user unable to access Test Environment after password update.,1,0,17,Normal
+TKT-1778,Several employees are experiencing repeated errors while accessing Internal Wiki; work is delayed.,19,0,7,High
+TKT-1754,Need assistance: Office Printer has a recurring error and upload tasks are blocked.,36,0,14,High
+TKT-1173,Critical failure on Payment Gateway; users are unable to log in and workflows are blocked.,215,1,16,Urgent
+TKT-1451,URGENT critical issue: Team Chat Plugin is slow and not working on my desk!,1,0,10,High
+TKT-1126,Department users are seeing frequent errors on Internal Wiki during peak hours.,38,0,13,High
+TKT-1931,Urgent outage on Core Network Router. System is down with repeated server failure alerts.,61,1,8,Urgent
+TKT-1531,Need routine maintenance check for Desktop Monitor; display settings keep resetting.,3,0,18,Normal
+TKT-1091,Critical failure on Authentication Server (SSO); users are unable to log in and workflows are blocked.,206,1,4,Urgent
+TKT-2162,Email Exchange Server is throwing an error and some users are unable to save their work.,18,1,15,High
+TKT-1182,Payment Gateway is not working properly; department workflow is partially blocked.,4,1,16,High
+TKT-2027,Conference Room Projector is not working properly; department workflow is partially blocked.,37,0,13,High
+TKT-2000,Reporting slow performance and intermittent error messages on Cloud API Gateway.,10,1,10,Urgent
+TKT-1252,Major Authentication Server (SSO) failure reported; all connections are down and staff are unable to proceed.,82,1,19,Urgent
+TKT-1070,Employee Badge Reader is running a bit slow today; please check when convenient.,3,0,22,Normal
+TKT-1132,Conference Room Projector is running a bit slow today; please check when convenient.,2,0,15,Normal
+TKT-1301,"URGENT: VPN Concentrator is completely down, causing a full outage for the team.",21,1,20,Urgent
+TKT-2133,Minor error on Conference Room Projector when exporting a weekly summary report.,1,0,9,Normal
+TKT-1327,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,10,Normal
+TKT-2020,Reporting slow performance and intermittent error messages on Training Portal.,35,0,12,High
+TKT-1500,Payroll Server is running a bit slow today; please check when convenient.,1,1,15,Normal
+TKT-1666,Desktop Monitor is not working on my workstation; requesting standard troubleshooting.,2,0,12,Normal
+TKT-1919,Minor error on Test Environment when exporting a weekly summary report.,1,0,10,Normal
+TKT-1496,Urgent outage on Cloud API Gateway. System is down with repeated server failure alerts.,182,1,16,Urgent
+TKT-1339,Urgent outage on Cloud API Gateway. System is down with repeated server failure alerts.,128,1,11,Urgent
+TKT-1964,"URGENT: Payment Gateway is completely down, causing a full outage for the team.",188,1,10,Urgent
+TKT-1165,"Urgent! Unable to print slides from Shared Network Drive, workflow blocked.",1,0,9,High
+TKT-1029,Critical failure on Training Portal; users are unable to log in and workflows are blocked.,248,0,13,Urgent
+TKT-1517,How do I configure email notifications in Shared Network Drive? Looking for guidance.,1,0,15,Normal
+TKT-1194,Need routine maintenance check for Team Chat Plugin; display settings keep resetting.,1,0,10,Normal
+TKT-2104,Critical failure on HR Leave Portal; users are unable to log in and workflows are blocked.,137,0,23,Urgent
+TKT-1170,URGENT critical issue: Team Chat Plugin is slow and not working on my desk!,1,0,12,High
+TKT-2059,Customer Portal is not working properly; department workflow is partially blocked.,41,1,18,Urgent
+TKT-1174,Users experiencing slow response and sync failure on Employee Badge Reader since morning.,9,0,14,High
+TKT-1519,"Cloud API Gateway feels slow for my account today, occasional timeout error.",1,1,7,High
+TKT-1969,Single user unable to access Desktop Monitor after password update.,1,0,16,Normal
+TKT-1702,Critical failure on ERP System; users are unable to log in and workflows are blocked.,104,1,2,Urgent
+TKT-1492,Department users are seeing frequent errors on Cloud API Gateway during peak hours.,21,1,14,High
+TKT-1074,Requesting software installation and access setup for Shared Network Drive.,2,0,17,Normal
+TKT-1981,Major Test Environment failure reported; all connections are down and staff are unable to proceed.,177,0,11,Urgent
+TKT-1588,Requesting software installation and access setup for Internal Wiki.,1,0,10,Normal
+TKT-1235,"Urgent! Unable to print slides from Shared Network Drive, workflow blocked.",1,0,15,High
+TKT-1215,"URGENT: Test Environment is completely down, causing a full outage for the team.",142,0,10,Urgent
+TKT-1947,Department users are seeing frequent errors on Test Environment during peak hours.,24,0,18,Normal
+TKT-1133,How do I configure email notifications in Payroll Server? Looking for guidance.,1,1,17,High
+TKT-2156,Getting a permission error on Email Exchange Server; unable to open my dashboard.,2,1,7,High
+TKT-1733,Urgent help needed: HR Leave Portal is not working for several team members.,28,0,0,Urgent
+TKT-1941,HR Leave Portal is running a bit slow today; please check when convenient.,4,0,17,Normal
+TKT-1186,Requesting software installation and access setup for Shared Network Drive.,1,0,13,Normal
+TKT-1042,"Core Network Router feels slow for my account today, occasional timeout error.",2,1,10,High
+TKT-1109,Employee Badge Reader is running a bit slow today; please check when convenient.,1,0,17,Normal
+TKT-1849,Need assistance: Desktop Monitor has a recurring error and upload tasks are blocked.,35,0,12,High
+TKT-1569,Users experiencing slow response and sync failure on Desktop Monitor since morning.,15,0,4,High
+TKT-1651,Minor error on Training Portal when exporting a weekly summary report.,1,0,11,Normal
+TKT-2001,Urgent help needed: ERP System is not working for several team members.,32,1,15,Urgent
+TKT-2166,Need assistance: Cloud API Gateway has a recurring error and upload tasks are blocked.,8,1,18,Urgent
+TKT-1484,Single user unable to access Conference Room Projector after password update.,2,0,9,Normal
+TKT-1469,Requesting software installation and access setup for Shared Network Drive.,2,0,16,Normal
+TKT-1025,Major Cloud API Gateway failure reported; all connections are down and staff are unable to proceed.,206,1,13,Urgent
+TKT-1661,Employee Badge Reader is running a bit slow today; please check when convenient.,2,0,14,Normal
+TKT-1680,Major Email Exchange Server failure reported; all connections are down and staff are unable to proceed.,28,1,9,Urgent
+TKT-1753,Training Portal is running a bit slow today; please check when convenient.,1,0,11,Normal
+TKT-1994,"Cloud API Gateway feels slow for my account today, occasional timeout error.",2,1,21,High
+TKT-1367,Single user unable to access Customer Portal after password update.,1,1,17,High
+TKT-1840,Reporting slow performance and intermittent error messages on Authentication Server (SSO).,9,1,18,High
+TKT-2053,Single user unable to access Test Environment after password update.,3,0,16,Normal
+TKT-1384,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,4,0,15,Normal
+TKT-1455,Minor error on Office Printer when exporting a weekly summary report.,1,0,17,Normal
+TKT-1265,Minor error on Shared Network Drive when exporting a weekly summary report.,3,0,11,Normal
+TKT-1761,Several employees are experiencing repeated errors while accessing HR Leave Portal; work is delayed.,28,0,15,High
+TKT-1980,Single user unable to access Employee Badge Reader after password update.,3,0,10,Normal
+TKT-1445,Users experiencing slow response and sync failure on Internal Wiki since morning.,25,0,9,High
+TKT-1396,Shared Network Drive is down across the floor; many employees are blocked and unable to work.,76,0,13,Urgent
+TKT-1742,Critical error on VPN Concentrator: service not working and multiple teams are blocked.,162,1,5,Urgent
+TKT-1177,Requesting software installation and access setup for Shared Network Drive.,1,0,13,Normal
+TKT-1019,How do I configure email notifications in Internal Wiki? Looking for guidance.,1,0,9,Normal
+TKT-1949,Single user unable to access Internal Wiki after password update.,2,0,12,Normal
+TKT-1815,Getting a permission error on Core Network Router; unable to open my dashboard.,1,1,9,High
+TKT-1596,Reporting slow performance and intermittent error messages on HR Leave Portal.,10,0,10,Normal
+TKT-1062,Urgent outage on Authentication Server (SSO). System is down with repeated server failure alerts.,225,1,5,Urgent
+TKT-1273,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,34,1,7,Urgent
+TKT-2126,Need assistance: Shared Network Drive has a recurring error and upload tasks are blocked.,3,0,18,Normal
+TKT-1279,Need assistance: Office Printer has a recurring error and upload tasks are blocked.,19,0,13,High
+TKT-1842,Major slowdown on Employee Badge Reader; 40+ staff seeing error and slow loading.,37,0,18,High
+TKT-1369,Users experiencing slow response and sync failure on Conference Room Projector since morning.,7,0,6,High
+TKT-1887,Single user unable to access Desktop Monitor after password update.,1,0,16,Normal
+TKT-2015,Reporting slow performance and intermittent error messages on Customer Portal.,13,1,9,Urgent
+TKT-1860,Critical failure on Training Portal; users are unable to log in and workflows are blocked.,152,0,3,Urgent
+TKT-1721,Users experiencing slow response and sync failure on Production Database since morning.,11,1,16,Urgent
+TKT-1826,Single user unable to access ERP System after password update.,1,1,16,High
+TKT-1548,Department users are seeing frequent errors on Employee Badge Reader during peak hours.,18,0,9,Normal
+TKT-1880,Team Chat Plugin is running a bit slow today; please check when convenient.,1,0,14,Normal
+TKT-1900,"URGENT: Production Database is completely down, causing a full outage for the team.",167,1,6,Urgent
+TKT-1457,Cloud API Gateway is running a bit slow today; please check when convenient.,1,1,14,Normal
+TKT-1394,Need routine maintenance check for Employee Badge Reader; display settings keep resetting.,1,0,9,Normal
+TKT-1676,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",205,1,7,Urgent
+TKT-1912,"URGENT: Payroll Server is completely down, causing a full outage for the team.",98,1,1,Urgent
+TKT-1965,Users experiencing slow response and sync failure on Employee Badge Reader since morning.,30,0,9,High
+TKT-1376,Minor error on Desktop Monitor when exporting a weekly summary report.,3,0,11,Normal
+TKT-1413,Reporting slow performance and intermittent error messages on Desktop Monitor.,19,0,1,High
+TKT-1075,Requesting software installation and access setup for HR Leave Portal.,1,0,16,Normal
+TKT-2122,Employee Badge Reader is down across the floor; many employees are blocked and unable to work.,98,0,18,Urgent
+TKT-1863,Department users are seeing frequent errors on Internal Wiki during peak hours.,11,0,10,Normal
+TKT-1501,Several employees are experiencing repeated errors while accessing Payroll Server; work is delayed.,36,1,13,Urgent
+TKT-1942,Desktop Monitor is running a bit slow today; please check when convenient.,3,0,13,Normal
+TKT-1617,Department users are seeing frequent errors on Internal Wiki during peak hours.,34,0,10,High
+TKT-1115,Minor error on Desktop Monitor when exporting a weekly summary report.,3,0,15,Normal
+TKT-1418,Production Database outage detected. Production operations are down and require urgent action.,145,1,15,Urgent
+TKT-1602,Single user unable to access HR Leave Portal after password update.,1,0,9,Normal
+TKT-1605,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,3,0,12,Normal
+TKT-1090,Major Payment Gateway failure reported; all connections are down and staff are unable to proceed.,219,1,0,Urgent
+TKT-2149,Minor error on Desktop Monitor when exporting a weekly summary report.,1,0,11,Normal
+TKT-1499,Users experiencing slow response and sync failure on Authentication Server (SSO) since morning.,6,1,16,High
+TKT-1876,Major Internal Wiki failure reported; all connections are down and staff are unable to proceed.,193,0,11,Urgent
+TKT-1927,Test Environment outage detected. Production operations are down and require urgent action.,228,0,14,Urgent
+TKT-1999,Minor error on Desktop Monitor when exporting a weekly summary report.,2,0,9,Normal
+TKT-1012,Critical failure on Payroll Server; users are unable to log in and workflows are blocked.,205,1,0,Urgent
+TKT-1397,"URGENT: Core Network Router is completely down, causing a full outage for the team.",155,1,0,Urgent
+TKT-1755,Need assistance: Shared Network Drive has a recurring error and upload tasks are blocked.,21,0,21,High
+TKT-1556,Shared Network Drive is throwing an error and some users are unable to save their work.,34,0,18,High
+TKT-1043,HR Leave Portal is not working on my workstation; requesting standard troubleshooting.,3,0,10,Normal
+TKT-1168,Requesting software installation and access setup for Desktop Monitor.,4,0,15,Normal
+TKT-1417,ERP System is not working properly; department workflow is partially blocked.,33,1,8,Urgent
+TKT-1577,Department users are seeing frequent errors on Shared Network Drive during peak hours.,19,0,16,High
+TKT-1268,Critical error on Core Network Router: service not working and multiple teams are blocked.,170,1,20,Urgent
+TKT-1808,URGENT critical issue: Office Printer is slow and not working on my desk!,1,0,11,High
+TKT-1427,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,2,0,13,Normal
+TKT-1691,VPN Concentrator outage detected. Production operations are down and require urgent action.,236,1,17,Urgent
+TKT-1545,Need routine maintenance check for VPN Concentrator; display settings keep resetting.,1,1,16,Normal
+TKT-2123,Several employees are experiencing repeated errors while accessing Payment Gateway; work is delayed.,28,1,8,Urgent
+TKT-1675,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,3,0,15,Normal
+TKT-1690,Need assistance: Desktop Monitor has a recurring error and upload tasks are blocked.,34,0,10,High
+TKT-2055,Production Database is not working properly; department workflow is partially blocked.,31,1,15,Urgent
+TKT-2177,Desktop Monitor is running a bit slow today; please check when convenient.,4,0,13,Normal
+TKT-2033,Minor error on Shared Network Drive when exporting a weekly summary report.,3,0,9,Normal
+TKT-2035,Need routine maintenance check for HR Leave Portal; display settings keep resetting.,1,0,10,Normal
+TKT-1258,Department users are seeing frequent errors on Desktop Monitor during peak hours.,43,0,23,High
+TKT-1336,Core Network Router is not working properly; department workflow is partially blocked.,40,1,10,Urgent
+TKT-1016,Production Database is not working properly; department workflow is partially blocked.,17,1,12,Urgent
+TKT-1902,Internal Wiki is not working properly; department workflow is partially blocked.,40,0,18,High
+TKT-1325,How do I configure email notifications in Shared Network Drive? Looking for guidance.,4,0,17,Normal
+TKT-1608,Intermittent failure on Internal Wiki causing delayed sync and error popups.,20,0,1,High
+TKT-2054,Desktop Monitor is running a bit slow today; please check when convenient.,2,0,17,Normal
+TKT-1791,Need assistance: Shared Network Drive has a recurring error and upload tasks are blocked.,35,0,11,High
+TKT-1223,Users experiencing slow response and sync failure on Conference Room Projector since morning.,9,0,15,High
+TKT-1180,Conference Room Projector is not working properly; department workflow is partially blocked.,10,0,14,High
+TKT-1100,Department users are seeing frequent errors on Team Chat Plugin during peak hours.,13,0,15,High
+TKT-1522,ERP System outage detected. Production operations are down and require urgent action.,110,1,13,Urgent
+TKT-1023,Requesting software installation and access setup for Employee Badge Reader.,3,0,17,Normal
+TKT-1357,Department users are seeing frequent errors on VPN Concentrator during peak hours.,7,1,10,High
+TKT-1734,Employee Badge Reader is down across the floor; many employees are blocked and unable to work.,32,0,11,Urgent
+TKT-2094,Single user unable to access Internal Wiki after password update.,1,0,1,Normal
+TKT-2112,Requesting software installation and access setup for Training Portal.,2,0,12,Normal
+TKT-1612,Requesting software installation and access setup for Shared Network Drive.,1,0,17,Normal
+TKT-2010,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",182,1,1,Urgent
+TKT-1341,Minor error on Employee Badge Reader when exporting a weekly summary report.,3,0,17,Normal
+TKT-1432,Major slowdown on Desktop Monitor; 40+ staff seeing error and slow loading.,78,0,9,High
+TKT-1962,Requesting software installation and access setup for HR Leave Portal.,1,0,20,Normal
+TKT-1218,Shared Network Drive is down across the floor; many employees are blocked and unable to work.,88,0,11,Urgent
+TKT-1204,Need assistance: Internal Wiki has a recurring error and upload tasks are blocked.,10,0,10,High
+TKT-1906,"URGENT: Email Exchange Server is completely down, causing a full outage for the team.",74,1,1,Urgent
+TKT-1923,How do I configure email notifications in Payroll Server? Looking for guidance.,1,1,13,Normal
+TKT-1094,Getting a permission error on Customer Portal; unable to open my dashboard.,1,1,18,High
+TKT-1911,Requesting software installation and access setup for Desktop Monitor.,1,0,13,Normal
+TKT-1069,Users experiencing slow response and sync failure on Payroll Server since morning.,24,1,12,Urgent
+TKT-1895,Employee Badge Reader is not working properly; department workflow is partially blocked.,34,0,17,High
+TKT-1285,Critical error on Payroll Server: service not working and multiple teams are blocked.,54,1,20,Urgent
+TKT-1697,Critical failure on ERP System; users are unable to log in and workflows are blocked.,246,1,2,Urgent
+TKT-1086,Critical failure on Production Database; users are unable to log in and workflows are blocked.,186,1,19,Urgent
+TKT-1435,Shared Network Drive is throwing an error and some users are unable to save their work.,13,0,15,High
+TKT-1797,Department users are seeing frequent errors on Training Portal during peak hours.,15,0,11,High
+TKT-1154,Training Portal is running a bit slow today; please check when convenient.,3,0,17,Normal
+TKT-1076,Users experiencing slow response and sync failure on Conference Room Projector since morning.,5,0,9,Normal
+TKT-2043,"URGENT: Customer Portal is completely down, causing a full outage for the team.",209,1,3,Urgent
+TKT-1581,Urgent help needed: VPN Concentrator is not working for several team members.,23,1,13,Urgent
+TKT-1447,Reporting slow performance and intermittent error messages on Desktop Monitor.,15,0,13,High
+TKT-1704,Urgent help needed: Training Portal is not working for several team members.,42,0,13,High
+TKT-1189,"VPN Concentrator feels slow for my account today, occasional timeout error.",2,1,12,High
+TKT-1272,Test Environment is not working on my workstation; requesting standard troubleshooting.,1,0,16,Normal
+TKT-1237,VPN Concentrator is throwing an error and some users are unable to save their work.,22,1,14,Urgent
+TKT-1488,Critical error on Payroll Server: service not working and multiple teams are blocked.,90,1,15,Urgent
+TKT-2160,Major slowdown on Employee Badge Reader; 40+ staff seeing error and slow loading.,49,0,14,High
+TKT-1560,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,167,1,18,Urgent
+TKT-1118,Payment Gateway is running a bit slow today; please check when convenient.,2,1,10,Normal
+TKT-1638,Urgent help needed: Core Network Router is not working for several team members.,9,1,18,High
+TKT-2128,Minor error on Desktop Monitor when exporting a weekly summary report.,4,0,11,Normal
+TKT-1751,Email Exchange Server is running a bit slow today; please check when convenient.,1,1,17,High
+TKT-1513,Intermittent failure on Conference Room Projector causing delayed sync and error popups.,19,0,19,High
+TKT-1634,Customer Portal is not working on my workstation; requesting standard troubleshooting.,2,1,9,High
+TKT-1786,Requesting software installation and access setup for Team Chat Plugin.,4,0,14,Normal
+TKT-2007,"Urgent! Unable to print slides from Conference Room Projector, workflow blocked.",1,0,13,High
+TKT-1853,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,3,0,9,Normal
+TKT-1127,"Urgent! Unable to print slides from Test Environment, workflow blocked.",1,0,14,Normal
+TKT-1117,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,232,1,23,Urgent
+TKT-1474,Desktop Monitor is running a bit slow today; please check when convenient.,3,0,17,Normal
+TKT-1741,Urgent outage on Cloud API Gateway. System is down with repeated server failure alerts.,250,1,3,Urgent
+TKT-1993,Users experiencing slow response and sync failure on Email Exchange Server since morning.,41,1,11,Urgent
+TKT-1058,Minor error on Employee Badge Reader when exporting a weekly summary report.,4,0,3,Normal
+TKT-1604,Urgent outage on Email Exchange Server. System is down with repeated server failure alerts.,70,1,8,Urgent
+TKT-1787,"Urgent! Unable to print slides from Employee Badge Reader, workflow blocked.",1,0,14,High
+TKT-1971,Requesting software installation and access setup for ERP System.,3,1,9,High
+TKT-1657,"URGENT: Authentication Server (SSO) is completely down, causing a full outage for the team.",108,1,5,Urgent
+TKT-1903,Several employees are experiencing repeated errors while accessing Team Chat Plugin; work is delayed.,8,0,14,Normal
+TKT-1922,Requesting software installation and access setup for Team Chat Plugin.,1,0,12,Normal
+TKT-1106,Reporting slow performance and intermittent error messages on Office Printer.,9,0,10,High
+TKT-1636,Need assistance: Employee Badge Reader has a recurring error and upload tasks are blocked.,24,0,14,High
+TKT-1370,Major slowdown on Internal Wiki; 40+ staff seeing error and slow loading.,73,0,18,High
+TKT-1269,Reporting slow performance and intermittent error messages on Customer Portal.,25,1,11,Urgent
+TKT-1656,Users experiencing slow response and sync failure on Team Chat Plugin since morning.,3,0,14,Normal
+TKT-1047,"URGENT: Core Network Router is completely down, causing a full outage for the team.",25,1,17,Urgent
+TKT-1350,URGENT critical issue: Shared Network Drive is slow and not working on my desk!,2,0,9,High
+TKT-1774,Urgent help needed: Office Printer is not working for several team members.,12,0,11,High
+TKT-1196,Conference Room Projector is running a bit slow today; please check when convenient.,4,0,9,Normal
+TKT-1103,Employee Badge Reader is throwing an error and some users are unable to save their work.,8,0,9,High
+TKT-1005,Urgent outage on Payment Gateway. System is down with repeated server failure alerts.,83,1,15,Urgent
+TKT-1620,Need routine maintenance check for Conference Room Projector; display settings keep resetting.,1,0,15,Normal
+TKT-1991,Several employees are experiencing repeated errors while accessing Desktop Monitor; work is delayed.,6,0,15,Normal
+TKT-1053,Critical failure on Cloud API Gateway; users are unable to log in and workflows are blocked.,86,1,19,Urgent
+TKT-1264,Critical failure on Payment Gateway; users are unable to log in and workflows are blocked.,198,1,15,Urgent
+TKT-2093,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,231,1,17,Urgent
+TKT-1444,Office Printer is down across the floor; many employees are blocked and unable to work.,118,0,19,Urgent
+TKT-1972,Users experiencing slow response and sync failure on Test Environment since morning.,12,0,17,High
+TKT-1783,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,4,0,14,Normal
+TKT-1847,Minor error on Shared Network Drive when exporting a weekly summary report.,3,0,16,Normal
+TKT-1692,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,87,1,4,Urgent
+TKT-1305,Cloud API Gateway is running a bit slow today; please check when convenient.,2,1,20,High
+TKT-1342,Reporting slow performance and intermittent error messages on Training Portal.,34,0,10,High
+TKT-1867,How do I configure email notifications in Shared Network Drive? Looking for guidance.,4,0,16,Normal
+TKT-1314,Critical error on Authentication Server (SSO): service not working and multiple teams are blocked.,219,1,14,Urgent
+TKT-1150,Getting a permission error on Payroll Server; unable to open my dashboard.,1,1,14,Normal
+TKT-1125,Minor error on Internal Wiki when exporting a weekly summary report.,1,0,17,Normal
+TKT-2063,Requesting software installation and access setup for Employee Badge Reader.,1,0,14,Normal
+TKT-1575,Need routine maintenance check for Shared Network Drive; display settings keep resetting.,1,0,16,Normal
+TKT-1698,Desktop Monitor is running a bit slow today; please check when convenient.,4,0,14,Normal
+TKT-1665,"Payment Gateway feels slow for my account today, occasional timeout error.",1,1,19,High
+TKT-1051,Minor error on Employee Badge Reader when exporting a weekly summary report.,3,0,10,Normal
+TKT-1727,Several employees are experiencing repeated errors while accessing Training Portal; work is delayed.,37,0,16,High
+TKT-1800,ERP System is not working properly; department workflow is partially blocked.,12,1,14,Urgent
+TKT-1354,Urgent help needed: Test Environment is not working for several team members.,6,0,10,High
+TKT-2153,Need assistance: Email Exchange Server has a recurring error and upload tasks are blocked.,15,1,17,Urgent
+TKT-1143,Department users are seeing frequent errors on Team Chat Plugin during peak hours.,39,0,10,High
+TKT-1471,Department users are seeing frequent errors on Desktop Monitor during peak hours.,10,0,6,High
+TKT-1654,How do I configure email notifications in Email Exchange Server? Looking for guidance.,1,1,9,Normal
+TKT-1400,Need assistance: HR Leave Portal has a recurring error and upload tasks are blocked.,15,0,12,High
+TKT-2154,Desktop Monitor outage detected. Production operations are down and require urgent action.,131,0,21,Urgent
+TKT-1938,Need routine maintenance check for Desktop Monitor; display settings keep resetting.,1,0,10,Normal
+TKT-1321,Several employees are experiencing repeated errors while accessing Email Exchange Server; work is delayed.,33,1,14,High
+TKT-1020,Reporting slow performance and intermittent error messages on ERP System.,40,1,13,Urgent
+TKT-1685,Getting a permission error on Customer Portal; unable to open my dashboard.,1,1,11,High
+TKT-1036,Critical failure on ERP System; users are unable to log in and workflows are blocked.,146,1,8,Urgent
+TKT-1825,Customer Portal is not working properly; department workflow is partially blocked.,14,1,8,Urgent
+TKT-1506,Urgent outage on Payroll Server. System is down with repeated server failure alerts.,117,1,11,Urgent
+TKT-1828,Urgent help needed: Test Environment is not working for several team members.,36,0,17,High
+TKT-2071,Several employees are experiencing repeated errors while accessing Training Portal; work is delayed.,41,0,14,High
+TKT-1408,Office Printer is not working properly; department workflow is partially blocked.,36,0,11,High
+TKT-1818,URGENT critical issue: Desktop Monitor is slow and not working on my desk!,1,0,15,High
+TKT-1538,Desktop Monitor is running a bit slow today; please check when convenient.,1,0,13,Normal
+TKT-1759,Need routine maintenance check for Desktop Monitor; display settings keep resetting.,1,0,16,Normal
+TKT-2069,Payment Gateway is throwing an error and some users are unable to save their work.,11,1,10,Urgent
+TKT-1893,Internal Wiki is throwing an error and some users are unable to save their work.,26,0,19,Urgent
+TKT-1039,"Payment Gateway feels slow for my account today, occasional timeout error.",1,1,20,High
+TKT-1176,Urgent outage on Team Chat Plugin. System is down with repeated server failure alerts.,153,0,14,Urgent
+TKT-1246,Several employees are experiencing repeated errors while accessing Shared Network Drive; work is delayed.,11,0,8,Normal
+TKT-1811,Requesting software installation and access setup for Conference Room Projector.,2,0,10,Normal
+TKT-2085,How do I configure email notifications in Training Portal? Looking for guidance.,1,0,11,Normal
+TKT-2078,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",171,1,18,Urgent
+TKT-1785,Reporting slow performance and intermittent error messages on Team Chat Plugin.,9,0,17,High
+TKT-2185,Need assistance: Customer Portal has a recurring error and upload tasks are blocked.,29,1,13,Urgent
+TKT-1490,"Urgent! Unable to print slides from Team Chat Plugin, workflow blocked.",1,0,13,Normal
+TKT-1155,Internal Wiki is not working on my workstation; requesting standard troubleshooting.,1,0,15,Normal
+TKT-1639,Urgent outage on Payment Gateway. System is down with repeated server failure alerts.,191,1,10,Urgent
+TKT-1663,Production Database is not working properly; department workflow is partially blocked.,9,1,17,High
+TKT-1854,Urgent outage on Payroll Server. System is down with repeated server failure alerts.,212,1,4,Urgent
+TKT-1288,Users experiencing slow response and sync failure on Internal Wiki since morning.,13,0,23,High
+TKT-1626,Need assistance: Payment Gateway has a recurring error and upload tasks are blocked.,23,1,18,Urgent
+TKT-2200,Payment Gateway outage detected. Production operations are down and require urgent action.,100,1,20,Urgent
+TKT-1686,Major slowdown on Conference Room Projector; 40+ staff seeing error and slow loading.,114,0,9,Urgent
+TKT-1873,Major slowdown on Team Chat Plugin; 40+ staff seeing error and slow loading.,65,0,14,Urgent
+TKT-1570,Major slowdown on Shared Network Drive; 40+ staff seeing error and slow loading.,61,0,18,Urgent
+TKT-2144,Several employees are experiencing repeated errors while accessing Payroll Server; work is delayed.,6,1,18,High
+TKT-1735,Intermittent failure on Customer Portal causing delayed sync and error popups.,17,1,4,Urgent
+TKT-1793,Reporting slow performance and intermittent error messages on HR Leave Portal.,25,0,8,High
+TKT-1018,Minor error on Shared Network Drive when exporting a weekly summary report.,2,0,16,Normal
+TKT-1128,Users experiencing slow response and sync failure on Authentication Server (SSO) since morning.,13,1,0,Urgent
+TKT-1323,Urgent help needed: Cloud API Gateway is not working for several team members.,36,1,17,Urgent
+TKT-1256,Critical failure on Email Exchange Server; users are unable to log in and workflows are blocked.,57,1,4,Urgent
+TKT-1944,Need assistance: Production Database has a recurring error and upload tasks are blocked.,39,1,9,Urgent
+TKT-2180,Major slowdown on Desktop Monitor; 40+ staff seeing error and slow loading.,98,0,8,High
+TKT-1191,Urgent help needed: Office Printer is not working for several team members.,27,0,18,High
+TKT-1116,How do I configure email notifications in Desktop Monitor? Looking for guidance.,3,0,10,Normal
+TKT-2174,"URGENT: Internal Wiki is completely down, causing a full outage for the team.",162,0,12,Urgent
+TKT-1889,Office Printer is not working on my workstation; requesting standard troubleshooting.,2,0,17,Normal
+TKT-1607,Minor error on Conference Room Projector when exporting a weekly summary report.,4,0,12,Normal
+TKT-1181,Shared Network Drive is running a bit slow today; please check when convenient.,1,0,18,Normal
+TKT-1302,Several employees are experiencing repeated errors while accessing Internal Wiki; work is delayed.,39,0,14,High
+TKT-1497,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",184,1,18,Urgent
+TKT-1349,Need assistance: Training Portal has a recurring error and upload tasks are blocked.,38,0,10,High
+TKT-2036,Requesting software installation and access setup for Shared Network Drive.,1,0,12,Normal
+TKT-1983,Cloud API Gateway outage detected. Production operations are down and require urgent action.,74,1,0,Urgent
+TKT-1745,How do I configure email notifications in Core Network Router? Looking for guidance.,1,1,16,Normal
+TKT-2152,Single user unable to access Internal Wiki after password update.,3,0,21,Normal
+TKT-1518,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,46,1,1,Urgent
+TKT-1373,Urgent help needed: VPN Concentrator is not working for several team members.,22,1,8,Urgent
+TKT-1046,"URGENT: ERP System is completely down, causing a full outage for the team.",234,1,16,Urgent
+TKT-1477,Need routine maintenance check for Employee Badge Reader; display settings keep resetting.,1,0,14,Normal
+TKT-1158,"URGENT: Customer Portal is completely down, causing a full outage for the team.",166,1,9,Urgent
+TKT-2047,Major Internal Wiki failure reported; all connections are down and staff are unable to proceed.,140,0,11,Urgent
+TKT-1172,Urgent help needed: Authentication Server (SSO) is not working for several team members.,39,1,8,Urgent
+TKT-1017,Single user unable to access Test Environment after password update.,3,0,9,Normal
+TKT-1512,Training Portal is not working properly; department workflow is partially blocked.,14,0,16,High
+TKT-1049,Reporting slow performance and intermittent error messages on Shared Network Drive.,24,0,15,High
+TKT-1192,Users experiencing slow response and sync failure on Authentication Server (SSO) since morning.,35,1,9,Urgent
+TKT-1547,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,3,0,12,Normal
+TKT-1516,Users experiencing slow response and sync failure on Production Database since morning.,39,1,12,High
+TKT-1978,Minor error on Office Printer when exporting a weekly summary report.,4,0,11,Normal
+TKT-1939,Need routine maintenance check for Cloud API Gateway; display settings keep resetting.,4,1,15,High
+TKT-1829,Customer Portal is throwing an error and some users are unable to save their work.,26,1,15,Urgent
+TKT-1984,Department users are seeing frequent errors on Employee Badge Reader during peak hours.,39,0,16,High
+TKT-1481,How do I configure email notifications in Test Environment? Looking for guidance.,3,0,17,Normal
+TKT-2129,Several employees are experiencing repeated errors while accessing Team Chat Plugin; work is delayed.,4,0,13,Normal
+TKT-1284,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,2,0,9,Normal
+TKT-2030,Urgent help needed: Core Network Router is not working for several team members.,34,1,11,Urgent
+TKT-1798,Urgent outage on Customer Portal. System is down with repeated server failure alerts.,188,1,11,Urgent
+TKT-1940,How do I configure email notifications in HR Leave Portal? Looking for guidance.,4,0,9,Normal
+TKT-1226,Office Printer is running a bit slow today; please check when convenient.,4,0,11,Normal
+TKT-1027,Requesting software installation and access setup for Conference Room Projector.,2,0,9,Normal
+TKT-1283,Major Desktop Monitor failure reported; all connections are down and staff are unable to proceed.,215,0,9,Urgent
+TKT-2150,Single user unable to access Internal Wiki after password update.,4,0,11,Normal
+TKT-1438,Reporting slow performance and intermittent error messages on Email Exchange Server.,31,1,14,Urgent
+TKT-2168,Need routine maintenance check for Payroll Server; display settings keep resetting.,1,1,19,High
+TKT-1365,Department users are seeing frequent errors on Team Chat Plugin during peak hours.,39,0,9,High
+TKT-1230,Training Portal is not working on my workstation; requesting standard troubleshooting.,1,0,14,Normal
+TKT-1038,Users experiencing slow response and sync failure on Internal Wiki since morning.,10,0,9,High
+TKT-1670,Need routine maintenance check for Production Database; display settings keep resetting.,1,1,13,Normal
+TKT-1750,Need routine maintenance check for Team Chat Plugin; display settings keep resetting.,2,0,9,Normal
+TKT-2181,Need assistance: Cloud API Gateway has a recurring error and upload tasks are blocked.,4,1,21,High
+TKT-1375,Minor error on Employee Badge Reader when exporting a weekly summary report.,3,0,16,Normal
+TKT-1470,Production Database is not working properly; department workflow is partially blocked.,30,1,12,Urgent
+TKT-1883,Single user unable to access HR Leave Portal after password update.,1,0,10,Normal
+TKT-2182,Email Exchange Server outage detected. Production operations are down and require urgent action.,165,1,17,Urgent
+TKT-1688,Need routine maintenance check for Payroll Server; display settings keep resetting.,2,1,15,Normal
+TKT-1033,Reporting slow performance and intermittent error messages on Core Network Router.,18,1,19,Urgent
+TKT-2011,Requesting software installation and access setup for Employee Badge Reader.,3,0,17,Normal
+TKT-2176,Urgent outage on ERP System. System is down with repeated server failure alerts.,88,1,1,Urgent
+TKT-1195,VPN Concentrator is throwing an error and some users are unable to save their work.,8,1,8,High
+TKT-2106,Major VPN Concentrator failure reported; all connections are down and staff are unable to proceed.,217,1,5,Urgent
+TKT-2114,Customer Portal outage detected. Production operations are down and require urgent action.,159,1,0,Urgent
+TKT-2064,Team Chat Plugin is running a bit slow today; please check when convenient.,2,0,10,Normal
+TKT-1504,URGENT critical issue: HR Leave Portal is slow and not working on my desk!,2,0,9,High
+TKT-1916,Test Environment is running a bit slow today; please check when convenient.,2,0,10,Normal
+TKT-1977,Department users are seeing frequent errors on Training Portal during peak hours.,41,0,17,High
+TKT-2183,Need routine maintenance check for Shared Network Drive; display settings keep resetting.,4,0,11,Normal
+TKT-2088,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,2,0,16,Normal
+TKT-1801,Desktop Monitor is running a bit slow today; please check when convenient.,1,0,11,Normal
+TKT-1580,Minor error on Conference Room Projector when exporting a weekly summary report.,3,0,14,Normal
+TKT-1161,Urgent help needed: Team Chat Plugin is not working for several team members.,4,0,11,Normal
+TKT-1681,Major Training Portal failure reported; all connections are down and staff are unable to proceed.,36,0,1,Urgent
+TKT-2198,Critical error on Payroll Server: service not working and multiple teams are blocked.,233,1,22,Urgent
+TKT-1163,Minor error on Employee Badge Reader when exporting a weekly summary report.,3,0,7,Normal
+TKT-1822,Need assistance: Office Printer has a recurring error and upload tasks are blocked.,3,0,10,Normal
+TKT-1706,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,1,0,17,Normal
+TKT-2009,Need assistance: Authentication Server (SSO) has a recurring error and upload tasks are blocked.,38,1,11,Urgent
+TKT-1878,Need routine maintenance check for Office Printer; display settings keep resetting.,1,0,13,Normal
+TKT-1896,Authentication Server (SSO) is throwing an error and some users are unable to save their work.,5,1,12,High
+TKT-1914,Urgent outage on Core Network Router. System is down with repeated server failure alerts.,184,1,14,Urgent
+TKT-2199,Minor error on Shared Network Drive when exporting a weekly summary report.,3,0,10,Normal
+TKT-1153,HR Leave Portal is running a bit slow today; please check when convenient.,2,0,12,Normal
+TKT-1979,Need assistance: Conference Room Projector has a recurring error and upload tasks are blocked.,39,0,13,High
+TKT-2003,Users experiencing slow response and sync failure on Payroll Server since morning.,17,1,6,Urgent
+TKT-1510,Critical failure on Payroll Server; users are unable to log in and workflows are blocked.,183,1,20,Urgent
+TKT-1112,Need assistance: Cloud API Gateway has a recurring error and upload tasks are blocked.,33,1,11,Urgent
+TKT-1227,Minor error on Shared Network Drive when exporting a weekly summary report.,4,0,15,Normal
+TKT-1986,Major Authentication Server (SSO) failure reported; all connections are down and staff are unable to proceed.,246,1,18,Urgent
+TKT-1852,Reporting slow performance and intermittent error messages on Email Exchange Server.,28,1,13,High
+TKT-1104,Need assistance: Training Portal has a recurring error and upload tasks are blocked.,35,0,14,High
+TKT-1422,Getting a permission error on Production Database; unable to open my dashboard.,2,1,7,High
+TKT-1420,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,9,Normal
+TKT-1625,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",91,1,7,Urgent
+TKT-1587,Users experiencing slow response and sync failure on Cloud API Gateway since morning.,33,1,16,Urgent
+TKT-2061,Urgent help needed: Employee Badge Reader is not working for several team members.,30,0,13,High
+TKT-1920,Requesting software installation and access setup for Conference Room Projector.,4,0,9,Normal
+TKT-1673,Office Printer is not working on my workstation; requesting standard troubleshooting.,3,0,14,Normal
+TKT-1120,Critical error on VPN Concentrator: service not working and multiple teams are blocked.,76,1,21,Urgent
+TKT-1054,Shared Network Drive is not working properly; department workflow is partially blocked.,35,0,14,High
+TKT-1152,"URGENT: Payroll Server is completely down, causing a full outage for the team.",20,1,6,Urgent
+TKT-1404,How do I configure email notifications in Conference Room Projector? Looking for guidance.,1,0,17,Normal
+TKT-2189,Critical error on Production Database: service not working and multiple teams are blocked.,166,1,10,Urgent
+TKT-1208,Critical failure on Core Network Router; users are unable to log in and workflows are blocked.,62,1,22,Urgent
+TKT-2135,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,4,0,16,Normal
+TKT-1659,Urgent help needed: Office Printer is not working for several team members.,31,0,16,High
+TKT-2097,Team Chat Plugin is not working on my workstation; requesting standard troubleshooting.,2,0,16,Normal
+TKT-1233,Reporting slow performance and intermittent error messages on Team Chat Plugin.,21,0,14,High
+TKT-1009,Need assistance: Payment Gateway has a recurring error and upload tasks are blocked.,22,1,9,Urgent
+TKT-1160,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,115,1,20,Urgent
+TKT-1037,Single user unable to access Employee Badge Reader after password update.,1,0,17,Normal
+TKT-1453,Authentication Server (SSO) outage detected. Production operations are down and require urgent action.,106,1,6,Urgent
+TKT-1652,Single user unable to access Internal Wiki after password update.,2,0,9,Normal
+TKT-1254,Requesting software installation and access setup for Test Environment.,2,0,15,Normal
+TKT-1304,Several employees are experiencing repeated errors while accessing Office Printer; work is delayed.,11,0,2,High
+TKT-1897,Critical error on Email Exchange Server: service not working and multiple teams are blocked.,201,1,10,Urgent
+TKT-2049,Department users are seeing frequent errors on Office Printer during peak hours.,39,0,15,Normal
+TKT-1881,Reporting slow performance and intermittent error messages on Team Chat Plugin.,37,0,18,High
+TKT-1572,Email Exchange Server is not working properly; department workflow is partially blocked.,31,1,10,Urgent
+TKT-1624,Users experiencing slow response and sync failure on Office Printer since morning.,16,0,13,High
+TKT-2145,Critical failure on ERP System; users are unable to log in and workflows are blocked.,216,1,20,Urgent
+TKT-2031,Getting a permission error on Email Exchange Server; unable to open my dashboard.,2,1,20,High
+TKT-2146,Major Cloud API Gateway failure reported; all connections are down and staff are unable to proceed.,232,1,14,Urgent
+TKT-1263,Urgent help needed: Team Chat Plugin is not working for several team members.,29,0,15,High
+TKT-1611,"URGENT: VPN Concentrator is completely down, causing a full outage for the team.",129,1,13,Urgent
+TKT-1298,Internal Wiki is running a bit slow today; please check when convenient.,1,0,12,Normal
+TKT-1990,URGENT critical issue: HR Leave Portal is slow and not working on my desk!,2,0,15,High
+TKT-1415,Critical error on Email Exchange Server: service not working and multiple teams are blocked.,206,1,15,Urgent
+TKT-1151,HR Leave Portal is running a bit slow today; please check when convenient.,1,0,11,Normal
+TKT-1946,Major Email Exchange Server failure reported; all connections are down and staff are unable to proceed.,199,1,7,Urgent
+TKT-1473,Critical error on Customer Portal: service not working and multiple teams are blocked.,160,1,13,Urgent
+TKT-1953,Critical error on VPN Concentrator: service not working and multiple teams are blocked.,169,1,1,Urgent
+TKT-1988,Users experiencing slow response and sync failure on Employee Badge Reader since morning.,38,0,4,Urgent
+TKT-1779,Training Portal is not working on my workstation; requesting standard troubleshooting.,1,0,1,Normal
+TKT-1641,"URGENT: Employee Badge Reader is completely down, causing a full outage for the team.",203,0,12,Urgent
+TKT-2190,Minor error on Desktop Monitor when exporting a weekly summary report.,4,0,17,Normal
+TKT-2143,Department users are seeing frequent errors on ERP System during peak hours.,43,1,11,High
+TKT-1551,Need routine maintenance check for Internal Wiki; display settings keep resetting.,2,0,14,Normal
+TKT-1640,Requesting software installation and access setup for ERP System.,2,1,16,Normal
+TKT-1936,Team Chat Plugin outage detected. Production operations are down and require urgent action.,94,0,1,Urgent
+TKT-1929,Urgent help needed: Office Printer is not working for several team members.,10,0,14,High
+TKT-1489,Test Environment is throwing an error and some users are unable to save their work.,44,0,16,High
+TKT-1820,Intermittent failure on Employee Badge Reader causing delayed sync and error popups.,17,0,20,High
+TKT-1711,Minor error on Team Chat Plugin when exporting a weekly summary report.,3,0,15,Normal
+TKT-2081,Minor error on Internal Wiki when exporting a weekly summary report.,2,0,17,Normal
+TKT-1148,Employee Badge Reader is running a bit slow today; please check when convenient.,1,0,10,Normal
+TKT-1147,Payroll Server is throwing an error and some users are unable to save their work.,17,1,10,High
+TKT-2175,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,9,Normal
+TKT-1963,Single user unable to access Shared Network Drive after password update.,1,0,12,Normal
+TKT-1346,Getting a permission error on VPN Concentrator; unable to open my dashboard.,2,1,9,High
+TKT-1403,Users experiencing slow response and sync failure on Training Portal since morning.,34,0,23,High
+TKT-1932,How do I configure email notifications in Conference Room Projector? Looking for guidance.,4,0,16,Normal
+TKT-1955,Critical failure on ERP System; users are unable to log in and workflows are blocked.,176,1,12,Urgent
+TKT-2125,Department users are seeing frequent errors on Office Printer during peak hours.,42,0,9,High
+TKT-1660,Requesting software installation and access setup for Internal Wiki.,3,0,5,Normal
+TKT-1464,"ERP System feels slow for my account today, occasional timeout error.",1,1,20,High
+TKT-1187,Single user unable to access Desktop Monitor after password update.,1,0,2,Normal
+TKT-1609,Major VPN Concentrator failure reported; all connections are down and staff are unable to proceed.,167,1,7,Urgent
+TKT-1144,Minor error on HR Leave Portal when exporting a weekly summary report.,2,0,17,Normal
+TKT-1752,Several employees are experiencing repeated errors while accessing Internal Wiki; work is delayed.,17,0,8,High
+TKT-1982,Office Printer is not working properly; department workflow is partially blocked.,11,0,10,High
+TKT-1198,URGENT critical issue: Employee Badge Reader is slow and not working on my desk!,1,0,9,High
+TKT-1884,Desktop Monitor is not working properly; department workflow is partially blocked.,7,0,11,High
+TKT-1280,Department users are seeing frequent errors on Payment Gateway during peak hours.,5,1,12,High
+TKT-1294,Reporting slow performance and intermittent error messages on Employee Badge Reader.,8,0,8,High
+TKT-2089,Users experiencing slow response and sync failure on HR Leave Portal since morning.,24,0,8,High
+TKT-1401,"Urgent! Unable to print slides from Desktop Monitor, workflow blocked.",2,0,13,High
+TKT-1123,Need routine maintenance check for Test Environment; display settings keep resetting.,3,0,15,Normal
+TKT-1203,Single user unable to access Office Printer after password update.,1,0,11,Normal
+TKT-1836,Employee Badge Reader is running a bit slow today; please check when convenient.,3,0,15,Normal
+TKT-1247,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,4,0,16,Normal
+TKT-2140,Intermittent failure on Office Printer causing delayed sync and error popups.,12,0,6,High
+TKT-1385,Department users are seeing frequent errors on Core Network Router during peak hours.,20,1,16,High
+TKT-1855,"URGENT: Payroll Server is completely down, causing a full outage for the team.",220,1,21,Urgent
+TKT-1220,Need assistance: Production Database has a recurring error and upload tasks are blocked.,6,1,16,Urgent
+TKT-1642,VPN Concentrator outage detected. Production operations are down and require urgent action.,95,1,5,Urgent
+TKT-1002,"Email Exchange Server feels slow for my account today, occasional timeout error.",2,1,18,High
+TKT-1113,Minor error on Team Chat Plugin when exporting a weekly summary report.,1,0,12,Normal
+TKT-1699,"URGENT: Payment Gateway is completely down, causing a full outage for the team.",37,1,7,Urgent
+TKT-1952,URGENT critical issue: Employee Badge Reader is slow and not working on my desk!,1,0,12,High
+TKT-2079,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,11,Normal
+TKT-1442,Critical error on VPN Concentrator: service not working and multiple teams are blocked.,212,1,22,Urgent
+TKT-1664,Reporting slow performance and intermittent error messages on VPN Concentrator.,9,1,16,High
+TKT-2197,Desktop Monitor is not working properly; department workflow is partially blocked.,15,0,3,Urgent
+TKT-1318,Several employees are experiencing repeated errors while accessing Payment Gateway; work is delayed.,35,1,15,High
+TKT-1649,How do I configure email notifications in Conference Room Projector? Looking for guidance.,1,0,11,Normal
+TKT-1710,URGENT critical issue: Training Portal is slow and not working on my desk!,1,0,10,High
+TKT-1973,Reporting slow performance and intermittent error messages on Office Printer.,36,0,13,High
+TKT-1628,Major slowdown on Desktop Monitor; 40+ staff seeing error and slow loading.,95,0,9,Urgent
+TKT-1633,Department users are seeing frequent errors on Payment Gateway during peak hours.,37,1,5,Urgent
+TKT-2172,Core Network Router is running a bit slow today; please check when convenient.,1,1,11,Normal
+TKT-2107,Office Printer is running a bit slow today; please check when convenient.,2,0,7,Normal
+TKT-1796,How do I configure email notifications in Training Portal? Looking for guidance.,1,0,12,Normal
+TKT-1646,How do I configure email notifications in Office Printer? Looking for guidance.,3,0,15,Normal
+TKT-2013,How do I configure email notifications in Desktop Monitor? Looking for guidance.,1,0,12,Normal
+TKT-1557,Production Database outage detected. Production operations are down and require urgent action.,78,1,11,Urgent
+TKT-1682,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,1,0,15,Normal
+TKT-1578,Need assistance: Shared Network Drive has a recurring error and upload tasks are blocked.,25,0,9,High
+TKT-1525,Major slowdown on Employee Badge Reader; 40+ staff seeing error and slow loading.,74,0,13,High
+TKT-2060,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,2,0,17,Normal
+TKT-1541,Test Environment is not working properly; department workflow is partially blocked.,36,0,16,High
+TKT-1749,Department users are seeing frequent errors on Training Portal during peak hours.,32,0,16,Normal
+TKT-2110,Major Cloud API Gateway failure reported; all connections are down and staff are unable to proceed.,141,1,14,Urgent
+TKT-1485,Single user unable to access Shared Network Drive after password update.,3,0,17,Normal
+TKT-1096,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,1,0,16,Normal
+TKT-2021,Urgent help needed: Authentication Server (SSO) is not working for several team members.,40,1,18,Urgent
+TKT-1564,HR Leave Portal is running a bit slow today; please check when convenient.,4,0,10,Normal
+TKT-1743,Training Portal is not working on my workstation; requesting standard troubleshooting.,1,0,16,Normal
+TKT-1864,Users experiencing slow response and sync failure on Training Portal since morning.,5,0,23,Normal
+TKT-1892,Single user unable to access Conference Room Projector after password update.,1,0,9,Normal
+TKT-2039,Requesting software installation and access setup for Training Portal.,1,0,11,Normal
+TKT-1207,Training Portal is not working properly; department workflow is partially blocked.,21,0,13,High
+TKT-1393,Urgent help needed: Test Environment is not working for several team members.,33,0,18,High
+TKT-1795,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,44,1,13,Urgent
+TKT-1871,How do I configure email notifications in Desktop Monitor? Looking for guidance.,4,0,10,Normal
+TKT-1398,Single user unable to access Internal Wiki after password update.,3,0,9,Normal
+TKT-1767,Office Printer is not working on my workstation; requesting standard troubleshooting.,2,0,11,Normal
+TKT-2100,"URGENT: Customer Portal is completely down, causing a full outage for the team.",193,1,18,Urgent
+TKT-2029,Urgent help needed: Authentication Server (SSO) is not working for several team members.,3,1,12,High
+TKT-1643,Core Network Router is running a bit slow today; please check when convenient.,4,1,9,High
+TKT-1613,Critical error on Conference Room Projector: service not working and multiple teams are blocked.,245,0,23,Urgent
+TKT-1961,Major VPN Concentrator failure reported; all connections are down and staff are unable to proceed.,178,1,9,Urgent
+TKT-1726,Authentication Server (SSO) is not working properly; department workflow is partially blocked.,34,1,17,High
+TKT-1684,Critical error on Email Exchange Server: service not working and multiple teams are blocked.,30,1,1,Urgent
+TKT-1099,Employee Badge Reader is not working on my workstation; requesting standard troubleshooting.,1,0,9,Normal
+TKT-1805,Requesting software installation and access setup for Employee Badge Reader.,4,0,16,Normal
+TKT-1407,Users experiencing slow response and sync failure on HR Leave Portal since morning.,6,0,14,High
+TKT-1503,Department users are seeing frequent errors on Payment Gateway during peak hours.,14,1,9,High
+TKT-2072,Critical failure on Core Network Router; users are unable to log in and workflows are blocked.,89,1,21,Urgent
+TKT-2057,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,52,1,17,Urgent
+TKT-1930,Urgent help needed: Conference Room Projector is not working for several team members.,10,0,18,High
+TKT-1780,Reporting slow performance and intermittent error messages on Payroll Server.,14,1,9,Urgent
+TKT-1201,Single user unable to access Office Printer after password update.,3,0,11,Normal
+TKT-1135,Internal Wiki is not working properly; department workflow is partially blocked.,39,0,11,High
+TKT-2052,How do I configure email notifications in Internal Wiki? Looking for guidance.,4,0,12,Normal
+TKT-1041,Requesting software installation and access setup for HR Leave Portal.,4,0,9,Normal
+TKT-2018,Requesting software installation and access setup for Desktop Monitor.,1,0,10,Normal
+TKT-1231,Urgent help needed: Employee Badge Reader is not working for several team members.,25,0,8,High
+TKT-1379,Users experiencing slow response and sync failure on Shared Network Drive since morning.,8,0,3,High
+TKT-1289,Critical error on Payroll Server: service not working and multiple teams are blocked.,242,1,21,Urgent
+TKT-1419,Desktop Monitor is running a bit slow today; please check when convenient.,1,0,15,Normal
+TKT-1392,Urgent help needed: Desktop Monitor is not working for several team members.,22,0,14,High
+TKT-1593,Users experiencing slow response and sync failure on Office Printer since morning.,4,0,11,Normal
+TKT-2087,"URGENT: Team Chat Plugin is completely down, causing a full outage for the team.",206,0,5,Urgent
+TKT-1648,Need assistance: Authentication Server (SSO) has a recurring error and upload tasks are blocked.,43,1,14,Urgent
+TKT-1521,Critical error on Payroll Server: service not working and multiple teams are blocked.,65,1,23,Urgent
+TKT-1065,Major VPN Concentrator failure reported; all connections are down and staff are unable to proceed.,204,1,21,Urgent
+TKT-1015,Single user unable to access Training Portal after password update.,2,0,14,Normal
+TKT-2065,Minor error on ERP System when exporting a weekly summary report.,4,1,13,High
+TKT-1493,Need assistance: Office Printer has a recurring error and upload tasks are blocked.,38,0,17,High
+TKT-1380,Getting a permission error on Production Database; unable to open my dashboard.,2,1,11,High
+TKT-1188,Office Printer is running a bit slow today; please check when convenient.,1,0,10,Normal
+TKT-1764,How do I configure email notifications in Team Chat Plugin? Looking for guidance.,2,0,12,Normal
+TKT-1217,Department users are seeing frequent errors on Core Network Router during peak hours.,21,1,9,High
+TKT-1792,Major Authentication Server (SSO) failure reported; all connections are down and staff are unable to proceed.,221,1,1,Urgent
+TKT-2077,Cloud API Gateway outage detected. Production operations are down and require urgent action.,80,1,18,Urgent
+TKT-1879,Urgent help needed: Desktop Monitor is not working for several team members.,7,0,9,High
+TKT-1338,Minor error on Training Portal when exporting a weekly summary report.,2,0,16,Normal
+TKT-1720,Getting a permission error on Payroll Server; unable to open my dashboard.,2,1,15,High
+TKT-1296,Critical error on Internal Wiki: service not working and multiple teams are blocked.,65,0,9,Urgent
+TKT-2017,Need routine maintenance check for Test Environment; display settings keep resetting.,1,0,14,Normal
+TKT-1456,Users experiencing slow response and sync failure on Email Exchange Server since morning.,43,1,10,Urgent
+TKT-1816,Department users are seeing frequent errors on ERP System during peak hours.,16,1,10,High
+TKT-1270,Critical error on Cloud API Gateway: service not working and multiple teams are blocked.,27,1,22,Urgent
+TKT-1996,Desktop Monitor is down across the floor; many employees are blocked and unable to work.,43,0,18,Urgent
+TKT-1202,How do I configure email notifications in Employee Badge Reader? Looking for guidance.,1,0,4,Normal
+TKT-1162,Minor error on Shared Network Drive when exporting a weekly summary report.,1,0,11,Normal
+TKT-1730,Minor error on Team Chat Plugin when exporting a weekly summary report.,1,0,12,Normal
+TKT-1402,Need routine maintenance check for Email Exchange Server; display settings keep resetting.,3,1,11,High
+TKT-1703,"URGENT: Team Chat Plugin is completely down, causing a full outage for the team.",75,0,6,Urgent
+TKT-2130,How do I configure email notifications in HR Leave Portal? Looking for guidance.,2,0,9,Normal
+TKT-1566,Need assistance: Training Portal has a recurring error and upload tasks are blocked.,24,0,13,High
+TKT-2022,Critical error on Payment Gateway: service not working and multiple teams are blocked.,87,1,15,Urgent
+TKT-2026,Team Chat Plugin is throwing an error and some users are unable to save their work.,20,0,1,High
+TKT-2105,Major Customer Portal failure reported; all connections are down and staff are unable to proceed.,96,1,11,Urgent
+TKT-1206,Critical error on Team Chat Plugin: service not working and multiple teams are blocked.,37,0,21,Urgent
+TKT-1035,Need routine maintenance check for Desktop Monitor; display settings keep resetting.,1,0,2,Normal
+TKT-1776,Reporting slow performance and intermittent error messages on Employee Badge Reader.,9,0,8,High
+TKT-1509,Critical error on Core Network Router: service not working and multiple teams are blocked.,239,1,6,Urgent
+TKT-2184,URGENT critical issue: Conference Room Projector is slow and not working on my desk!,1,0,11,High
+TKT-1092,Requesting software installation and access setup for Desktop Monitor.,1,0,9,Normal
+TKT-1898,Department users are seeing frequent errors on HR Leave Portal during peak hours.,16,0,12,High
+TKT-1565,Critical error on Customer Portal: service not working and multiple teams are blocked.,236,1,22,Urgent
+TKT-1777,Reporting slow performance and intermittent error messages on Test Environment.,19,0,21,High
+TKT-1242,Requesting software installation and access setup for Employee Badge Reader.,1,0,16,Normal
+TKT-1014,Critical error on Core Network Router: service not working and multiple teams are blocked.,121,1,16,Urgent
+TKT-1316,Team Chat Plugin is throwing an error and some users are unable to save their work.,29,0,18,High
+TKT-1601,Users experiencing slow response and sync failure on Team Chat Plugin since morning.,5,0,20,Normal
+TKT-1388,Minor error on Shared Network Drive when exporting a weekly summary report.,1,0,11,Normal
+TKT-1167,Conference Room Projector is running a bit slow today; please check when convenient.,3,0,16,Normal
+TKT-1841,Requesting software installation and access setup for Shared Network Drive.,1,0,15,Normal
+TKT-1021,Several employees are experiencing repeated errors while accessing Payment Gateway; work is delayed.,13,1,11,High
+TKT-1647,Minor error on Employee Badge Reader when exporting a weekly summary report.,3,0,9,Normal
+TKT-2155,Urgent help needed: Desktop Monitor is not working for several team members.,4,0,17,Normal
+TKT-1832,Urgent outage on Payroll Server. System is down with repeated server failure alerts.,120,1,6,Urgent
+TKT-1563,Authentication Server (SSO) is not working properly; department workflow is partially blocked.,11,1,12,Urgent
+TKT-2171,Critical failure on Customer Portal; users are unable to log in and workflows are blocked.,106,1,19,Urgent
+TKT-1687,How do I configure email notifications in Conference Room Projector? Looking for guidance.,1,0,9,Normal
+TKT-1958,Users experiencing slow response and sync failure on Team Chat Plugin since morning.,36,0,17,High
+TKT-1190,Shared Network Drive is running a bit slow today; please check when convenient.,2,0,11,Normal
+TKT-1976,Production Database is not working properly; department workflow is partially blocked.,28,1,16,Urgent
+TKT-1700,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,15,Normal
+TKT-1511,Critical failure on VPN Concentrator; users are unable to log in and workflows are blocked.,145,1,20,Urgent
+TKT-2083,Office Printer is running a bit slow today; please check when convenient.,1,0,9,Normal
+TKT-1475,Single user unable to access Desktop Monitor after password update.,4,0,13,Normal
+TKT-1857,Customer Portal is not working on my workstation; requesting standard troubleshooting.,1,1,17,High
+TKT-1748,Users experiencing slow response and sync failure on Payment Gateway since morning.,4,1,8,High
+TKT-1253,Single user unable to access Training Portal after password update.,1,0,12,Normal
+TKT-1022,Payment Gateway outage detected. Production operations are down and require urgent action.,98,1,23,Urgent
+TKT-1460,Getting a permission error on Payroll Server; unable to open my dashboard.,2,1,10,High
+TKT-1277,How do I configure email notifications in HR Leave Portal? Looking for guidance.,2,0,12,Normal
+TKT-1956,Urgent outage on Cloud API Gateway. System is down with repeated server failure alerts.,75,1,5,Urgent
+TKT-1386,Department users are seeing frequent errors on Desktop Monitor during peak hours.,31,0,11,High
+TKT-1806,URGENT critical issue: Shared Network Drive is slow and not working on my desk!,1,0,13,High
+TKT-1344,Major Conference Room Projector failure reported; all connections are down and staff are unable to proceed.,196,0,9,Urgent
+TKT-1770,Training Portal is not working on my workstation; requesting standard troubleshooting.,2,0,13,Normal
+TKT-1131,Intermittent failure on Payroll Server causing delayed sync and error popups.,12,1,23,Urgent
+TKT-1872,How do I configure email notifications in Email Exchange Server? Looking for guidance.,1,1,14,High
+TKT-2124,Customer Portal outage detected. Production operations are down and require urgent action.,221,1,2,Urgent
+TKT-1088,Urgent outage on Conference Room Projector. System is down with repeated server failure alerts.,30,0,21,Urgent
+TKT-1331,Urgent outage on Payment Gateway. System is down with repeated server failure alerts.,77,1,7,Urgent
+TKT-1467,"Urgent! Unable to print slides from Training Portal, workflow blocked.",1,0,9,High
+TKT-1122,"URGENT: Payment Gateway is completely down, causing a full outage for the team.",214,1,20,Urgent
+TKT-2045,Urgent outage on Production Database. System is down with repeated server failure alerts.,118,1,3,Urgent
+TKT-2096,Conference Room Projector is not working on my workstation; requesting standard troubleshooting.,1,0,8,Normal
+TKT-2131,Internal Wiki is running a bit slow today; please check when convenient.,4,0,14,Normal
+TKT-1861,"URGENT: Cloud API Gateway is completely down, causing a full outage for the team.",164,1,4,Urgent
+TKT-2127,Requesting software installation and access setup for Office Printer.,3,0,10,Normal
