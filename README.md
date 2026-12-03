@@ -2,6 +2,8 @@
 
 An end-to-end supervised Machine Learning project that classifies IT support tickets into **Urgent**, **High**, and **Normal** priority levels, backed by exploratory data analysis, Pandas feature engineering, Scikit-learn model comparison using **Macro F1-score**, Joblib persistence, and an interactive **Streamlit** decision-support dashboard.
 
+**Live Deployed App:** https://it-app-desk-ticket-priority-classifier-ipexttuhrhbzfcmljzgsxy.streamlit.app/
+
 ---
 
 ## 1. Problem Statement
@@ -180,6 +182,9 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/helpdesk_priority_
 ```
 
 ### Run the Streamlit Application
+**Live Demo:** https://it-app-desk-ticket-priority-classifier-ipexttuhrhbzfcmljzgsxy.streamlit.app/
+
+Or run locally:
 ```bash
 streamlit run app/streamlit_app.py
 ```
